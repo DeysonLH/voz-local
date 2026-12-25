@@ -1,0 +1,650 @@
+[
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 3,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.888,
+  "actual": "K-Orise.",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 3,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.464,
+  "actual": "¿Qué oras?",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 12,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.432,
+  "actual": "Detente.",
+  "expected": "Detente."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 12,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.551,
+  "actual": "Etente.",
+  "expected": "Detente."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 13,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.398,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 13,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.435,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 1,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.403,
+  "actual": "Abré la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 1,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.626,
+  "actual": "Abré la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 2,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.679,
+  "actual": "Abre Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 2,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.412,
+  "actual": "Abré Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 4,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.569,
+  "actual": "Busca el archivo Academico. Busca el archivo Academico.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 4,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.703,
+  "actual": "Busca el archivo AcademyGO.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 5,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.505,
+  "actual": "Baja el volumen al 30%.",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 5,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.392,
+  "actual": "Vaza el volumen al 30%",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 6,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.39,
+  "actual": "Abré Visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 6,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.38,
+  "actual": "Abre Visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 11,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.413,
+  "actual": "Explícame cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 11,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.469,
+  "actual": "Explícame cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 3,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.637,
+  "actual": "K. oras.",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 3,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.325,
+  "actual": "Quéorás.",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 12,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.358,
+  "actual": "Detente.",
+  "expected": "Detente."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 12,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.354,
+  "actual": "Ethente.",
+  "expected": "Detente."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 13,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.315,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 13,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.317,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 1,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.323,
+  "actual": "Abre la calculadoras.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 1,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.333,
+  "actual": "Abre la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 2,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.319,
+  "actual": "Abre Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 2,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.318,
+  "actual": "Abre Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 4,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.358,
+  "actual": "Busca el archivo académico.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 4,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.411,
+  "actual": "Busca el archivo académico.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 5,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.38,
+  "actual": "Baja el volumen al 30%",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 5,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.327,
+  "actual": "Vaza el volumen al 30%",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 6,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.333,
+  "actual": "Abre visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 6,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.329,
+  "actual": "Abre visual de estudioco.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "base",
+  "voice": 0,
+  "index": 11,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.351,
+  "actual": "Explícame cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "base",
+  "voice": 6,
+  "index": 11,
+  "cue": "Detente. Cancela. Para.",
+  "latency": 0.337,
+  "actual": "Explícame cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 3,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.516,
+  "actual": "Qué hora es.",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 3,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.207,
+  "actual": "¿Qué hora es? ¿Qué hora es?",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 12,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.803,
+  "actual": "De興, De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興. De興.",
+  "expected": "Detente."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 12,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.197,
+  "actual": "NetEendé.",
+  "expected": "Detente."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 13,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.203,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 13,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.195,
+  "actual": "Cancela. Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 1,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.211,
+  "actual": "Abren la calculadora. Abren la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 1,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.21,
+  "actual": "Abre la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 2,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.186,
+  "actual": "Abre Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 2,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.218,
+  "actual": "Abre Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 4,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.336,
+  "actual": "Busca el Archivo AcademyGO.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 4,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.207,
+  "actual": "Busca el archivo acá de vivo.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 5,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.214,
+  "actual": "Vaja el volumen al 30%.",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 5,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.202,
+  "actual": "Vasa al volumen al 30%.",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 6,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.19,
+  "actual": "Abre Visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 6,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.198,
+  "actual": "Abrre Visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "tiny",
+  "voice": 0,
+  "index": 11,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.21,
+  "actual": "Explica-me cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "tiny",
+  "voice": 6,
+  "index": 11,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 0.214,
+  "actual": "Explica-me cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 3,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 2.01,
+  "actual": "¿Qué horas?",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 3,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.959,
+  "actual": "¿Qué hora es?",
+  "expected": "¿Qué hora es?"
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 12,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.246,
+  "actual": "Detente.",
+  "expected": "Detente."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 12,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.228,
+  "actual": "Detente.",
+  "expected": "Detente."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 13,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.208,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 13,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.375,
+  "actual": "Cancela.",
+  "expected": "Cancela."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 1,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.519,
+  "actual": "Abre la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 1,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 2.59,
+  "actual": "Abre la calculadora.",
+  "expected": "Abre la calculadora."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 2,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.895,
+  "actual": "Abre Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 2,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 2.498,
+  "actual": "Abré Google Chrome.",
+  "expected": "Abre Gúgol Cróm."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 4,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.808,
+  "actual": "Busca el archivo AcademiGO.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 4,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.991,
+  "actual": "Busca el archivo académico.",
+  "expected": "Busca el archivo Academi Go."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 5,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.664,
+  "actual": "Baja el volumen al 30%.",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 5,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.892,
+  "actual": "Baja el volumen al 30%.",
+  "expected": "Baja el volumen al treinta por ciento."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 6,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.505,
+  "actual": "Abre Visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 6,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.479,
+  "actual": "Abre Visual Studio Code.",
+  "expected": "Abre Víshual Estudio Cód."
+ },
+ {
+  "name": "small",
+  "voice": 0,
+  "index": 11,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.773,
+  "actual": "Explícame cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ },
+ {
+  "name": "small",
+  "voice": 6,
+  "index": 11,
+  "cue": "¿Qué hora es? Abre la calculadora. Detente. Cancela. Deyson, Jarvis, Google Chrome, Visual Studio Code, NetBeans y AcademiGO.",
+  "latency": 1.451,
+  "actual": "Explícame cómo funciona la energía solar.",
+  "expected": "Explícame cómo funciona la energía solar."
+ }
+]

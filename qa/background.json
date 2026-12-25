@@ -1,0 +1,800 @@
+[
+ {
+  "file": "1-103995-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-103995-A-30.wav",
+  "credit": "- [1-103995-A.ogg]: clip derived from Bassdrum_Shell_Ticks.aif (http://www.freesound.org/people/RutgerMuller/sounds/103995/) by RutgerMuller [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "1c1d3e65b7a58658766180d2faeeb9bdd1fe7405119bf100d9cd2f671a6e2b11"
+ },
+ {
+  "file": "1-103999-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-103999-A-30.wav",
+  "credit": "- [1-103999-A.ogg]: clip derived from Wood_Knocks_2.aif (http://www.freesound.org/people/RutgerMuller/sounds/103999/) by RutgerMuller [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e"
+ },
+ {
+  "file": "1-115920-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-115920-A-22.wav",
+  "credit": "- [1-115920-A.ogg]: clip derived from Clapping, Medium Audience, slow to fast.wav (http://www.freesound.org/people/issalcake/sounds/115920/) by issalcake [CC0]",
+  "category": "clapping",
+  "sha256": "8ed0886be0b6491573df97a5541b270415f95573cfef9b9ff0360a2b0d042bb6"
+ },
+ {
+  "file": "1-115920-B-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-115920-B-22.wav",
+  "credit": "- [1-115920-B.ogg]: clip derived from Clapping, Medium Audience, slow to fast.wav (http://www.freesound.org/people/issalcake/sounds/115920/) by issalcake [CC0]",
+  "category": "clapping",
+  "sha256": "1674d1ae06080afb7d4d91b3228fe1ab8fd4f27170c5ad76751db4e844aaf0e2"
+ },
+ {
+  "file": "1-115921-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-115921-A-22.wav",
+  "credit": "- [1-115921-A.ogg]: clip derived from Clapping, Small audience, far away.wav (http://www.freesound.org/people/issalcake/sounds/115921/) by issalcake [CC0]",
+  "category": "clapping",
+  "sha256": "b87d30852b565dd2b7d5c33b6ef5d4bbaaf1c03235f98a85fde1d3ba70f1c027"
+ },
+ {
+  "file": "1-118206-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-118206-A-31.wav",
+  "credit": "- [1-118206-A.ogg]: clip derived from Mac Book Pro Track Pad Click.aif (http://www.freesound.org/people/MegaPenguin13/sounds/118206/) by MegaPenguin13 [CC0]",
+  "category": "mouse_click",
+  "sha256": "4461fa26f119749f99a4762be421d0d64e774960be7eef9780812d48580e48fb"
+ },
+ {
+  "file": "1-33658-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-33658-A-26.wav",
+  "credit": "- [1-33658-A.ogg]: clip derived from laughter.wav (http://www.freesound.org/people/sagetyrtle/sounds/33658/) by sagetyrtle [CC0]",
+  "category": "laughing",
+  "sha256": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528"
+ },
+ {
+  "file": "1-36164-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-36164-A-26.wav",
+  "credit": "- [1-36164-A.ogg]: clip derived from laughs2.wav (http://www.freesound.org/people/sagetyrtle/sounds/36164/) by sagetyrtle [CC0]",
+  "category": "laughing",
+  "sha256": "1e458a12c75bae2b27e719449f4a8036e315da58c4c1871318f39170039bc193"
+ },
+ {
+  "file": "1-36164-B-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-36164-B-26.wav",
+  "credit": "- [1-36164-B.ogg]: clip derived from laughs2.wav (http://www.freesound.org/people/sagetyrtle/sounds/36164/) by sagetyrtle [CC0]",
+  "category": "laughing",
+  "sha256": "c4ae2f7010e965c71e0564f4300c3b24b3ea32be65ece7ca885c95b8883e6cc9"
+ },
+ {
+  "file": "1-52290-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-52290-A-30.wav",
+  "credit": "- [1-52290-A.ogg]: clip derived from door knock.wav (http://www.freesound.org/people/XxBirdoxX/sounds/52290/) by XxBirdoxX [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "09082f42b1ee2bc467eab41e2251419eb29fbf0b8bb7ab72a4b04812641c5dc6"
+ },
+ {
+  "file": "1-62594-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-62594-A-32.wav",
+  "credit": "- [1-62594-A.ogg]: clip derived from Keyboard.wav (http://www.freesound.org/people/bsumusictech/sounds/62594/) by bsumusictech [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "a8adb317bb75afae3395204f0d0e19fb0230539d0a2cd02d6e2cc424cb3efe05"
+ },
+ {
+  "file": "1-63679-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-63679-A-24.wav",
+  "credit": "- [1-63679-A.ogg]: clip derived from 1125coughing.wav (http://www.freesound.org/people/sagetyrtle/sounds/63679/) by sagetyrtle [CC0]",
+  "category": "coughing",
+  "sha256": "d6905ec0b2937aae9bf3a2bcb35950d2d5dec0c7dcd8414af9a45f3116d3272a"
+ },
+ {
+  "file": "1-72695-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-72695-A-26.wav",
+  "credit": "- [1-72695-A.ogg]: clip derived from laugh5_woman.wav (http://www.freesound.org/people/sagetyrtle/sounds/72695/) by sagetyrtle [CC0]",
+  "category": "laughing",
+  "sha256": "00e40dabc61f55f7b41edb89a6690f1dc12c69321eb14c7272fb57d286f97e9a"
+ },
+ {
+  "file": "1-73123-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-73123-A-26.wav",
+  "credit": "- [1-73123-A.ogg]: clip derived from 0524laugh.wav (http://www.freesound.org/people/sagetyrtle/sounds/73123/) by sagetyrtle [CC0]",
+  "category": "laughing",
+  "sha256": "8057fd399edeefc25205d97ef8577693154507e9be4fcd7c4663eb14a6ee59f7"
+ },
+ {
+  "file": "1-79711-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-79711-A-32.wav",
+  "credit": "- [1-79711-A.ogg]: clip derived from typing_soft.wav (http://www.freesound.org/people/beckmen/sounds/79711/) by beckmen [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "f3fd05d3bfed74942257ef036a83c7775c00a4213fd471c5ad6868e9487db525"
+ },
+ {
+  "file": "1-81001-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-81001-A-30.wav",
+  "credit": "- [1-81001-A.ogg]: clip derived from Knock on door.mp3 (http://www.freesound.org/people/payattention/sounds/81001/) by payattention [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "9f3bb3b76f7094b8f0df0385cc1feb208b55823efb08ab0cc50799a303400f48"
+ },
+ {
+  "file": "1-81001-B-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-81001-B-30.wav",
+  "credit": "- [1-81001-B.ogg]: clip derived from Knock on door.mp3 (http://www.freesound.org/people/payattention/sounds/81001/) by payattention [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "bab8493c0ffff799ecfc8f1f112ec52a9efbf522535ad0007dedaf53e9c766b9"
+ },
+ {
+  "file": "1-81851-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-81851-A-31.wav",
+  "credit": "- [1-81851-A.ogg]: clip derived from clics.ogg (http://www.freesound.org/people/aneolus/sounds/81851/) by aneolus [CC0]",
+  "category": "mouse_click",
+  "sha256": "3e81a17a5c1b196b3ad300ad5eee300eddafa97f45edb9a38ca189767d647f04"
+ },
+ {
+  "file": "1-95563-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-95563-A-31.wav",
+  "credit": "- [1-95563-A.ogg]: clip derived from mouse.wav (http://www.freesound.org/people/j1987/sounds/95563/) by j1987 [CC0]",
+  "category": "mouse_click",
+  "sha256": "7ba5e3d458310ab1593fb5a9125efdfb88a10531e9af9159d70d4b87376b3912"
+ },
+ {
+  "file": "2-109316-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-109316-A-32.wav",
+  "credit": "- [2-109316-A.ogg]: clip derived from Keyboard, writing.wav (http://www.freesound.org/people/Ryding/sounds/109316/) by Ryding [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "29b85ff0c4551fff8893f1b70faee79f0de8edf383f15877cfdeedb4b9aeabce"
+ },
+ {
+  "file": "2-114254-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-114254-A-30.wav",
+  "credit": "- [2-114254-A.ogg]: clip derived from Knocking.wav (http://www.freesound.org/people/GodofPH/sounds/114254/) by GodofPH [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "5717c5c7a3bce7f38c9c444ef54f4c702cca53a6e368a6dc5b1cfb8388f7f9eb"
+ },
+ {
+  "file": "2-118624-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-118624-A-30.wav",
+  "credit": "- [2-118624-A.ogg]: clip derived from Door Open and Close - Close Mic.wav (http://www.freesound.org/people/E-Audio/sounds/118624/) by E-Audio [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "9da7306a102bb32df6375513c35f7211c002b078b5d1161e3d8ca234867216e6"
+ },
+ {
+  "file": "2-118625-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-118625-A-30.wav",
+  "credit": "- [2-118625-A.ogg]: clip derived from Door Open and Close - Ortf.wav (http://www.freesound.org/people/E-Audio/sounds/118625/) by E-Audio [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "547e4a4b40cbc54a390e4e20ca8740bae55659dcd6dfaf3f872147fc7b87eb93"
+ },
+ {
+  "file": "2-118817-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-118817-A-32.wav",
+  "credit": "- [2-118817-A.ogg]: clip derived from 25_Typing.wav (http://www.freesound.org/people/lmbubec/sounds/118817/) by lmbubec [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "5f4f048fde966a014079f5a42a0d5658df58b2db9802d577b206a32f0d9a2042"
+ },
+ {
+  "file": "2-119139-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-119139-A-31.wav",
+  "credit": "- [2-119139-A.ogg]: clip derived from Mouse Clicking.wav (http://www.freesound.org/people/esperri/sounds/119139/) by esperri [CC0]",
+  "category": "mouse_click",
+  "sha256": "ddb156148e7cd6fc096f0d6192f4bfbad9c744be7c98c8021f8767e069c79bbf"
+ },
+ {
+  "file": "2-123896-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-123896-A-24.wav",
+  "credit": "- [2-123896-A.ogg]: clip derived from cough.wav (http://www.freesound.org/people/Sempoo/sounds/123896/) by Sempoo [CC0]",
+  "category": "coughing",
+  "sha256": "4e1720d93a23e4e005b688fdddeed30a6cb3ff04ebf706921de8d01d0d1dfa3e"
+ },
+ {
+  "file": "2-133889-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-133889-A-30.wav",
+  "credit": "- [2-133889-A.ogg]: clip derived from Large wood door Knocking (http://www.freesound.org/people/aroth4/sounds/133889/) by aroth4 [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "107b60bc008ec68f0cd71632c12b7518ed4dfd5183538fc31b80db3800ee6e3b"
+ },
+ {
+  "file": "2-134915-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-134915-A-30.wav",
+  "credit": "- [2-134915-A.ogg]: clip derived from Knocking 2 (http://www.freesound.org/people/barrygusey/sounds/134915/) by barrygusey [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "18d40b05f1f00bde85437275e099b2bc1d1ef55d98e9b086858b0506b270d9ee"
+ },
+ {
+  "file": "2-138257-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-138257-A-31.wav",
+  "credit": "- [2-138257-A.ogg]: clip derived from Mouse Click_Sequence.wav (http://www.freesound.org/people/Hupguy/sounds/138257/) by Hupguy [CC0]",
+  "category": "mouse_click",
+  "sha256": "0f7db8fab85711c06dfba72c2afc2469d9180b9d66f96a93dbd2703f1e88c09b"
+ },
+ {
+  "file": "2-140841-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-140841-A-30.wav",
+  "credit": "- [2-140841-A.ogg]: clip derived from Knocking on a Door (http://www.freesound.org/people/thecluegeek/sounds/140841/) by thecluegeek [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "1641e186482eb7088b54b56bfe3a2c4526b00e7f4ec046dddea6effe945e7298"
+ },
+ {
+  "file": "2-146877-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-146877-A-31.wav",
+  "credit": "- [2-146877-A.ogg]: clip derived from Mouse clicks and scroll wheel (http://www.freesound.org/people/tgfcoder/sounds/146877/) by tgfcoder [CC0]",
+  "category": "mouse_click",
+  "sha256": "7ec974a6e3645d9c5fd059a9e0c08eda1b5c66817cacc7fbaddb46264f79c4dc"
+ },
+ {
+  "file": "2-146877-B-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-146877-B-31.wav",
+  "credit": "- [2-146877-B.ogg]: clip derived from Mouse clicks and scroll wheel (http://www.freesound.org/people/tgfcoder/sounds/146877/) by tgfcoder [CC0]",
+  "category": "mouse_click",
+  "sha256": "aee94c840e7e7eb96f10bf94fc335573322c90ae4f08aa0b7dc59c2c5ec269bb"
+ },
+ {
+  "file": "2-152895-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-152895-A-31.wav",
+  "credit": "- [2-152895-A.ogg]: clip derived from Sound of a mouse being clicked  (http://www.freesound.org/people/davidkyoku/sounds/152895/) by davidkyoku [CC0]",
+  "category": "mouse_click",
+  "sha256": "703b2a849372f6e18257fab9e14fd396de570fd68c194d286a6c053cd917b110"
+ },
+ {
+  "file": "2-152964-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-152964-A-31.wav",
+  "credit": "- [2-152964-A.ogg]: clip derived from 003_click.wav (http://www.freesound.org/people/JL_barrett/sounds/152964/) by JL_barrett [CC0]",
+  "category": "mouse_click",
+  "sha256": "53b122c3e157659dea11e7fc0ef200ecebc3e89e0e415ba5d9429cc1d0eb2609"
+ },
+ {
+  "file": "2-154688-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-154688-A-31.wav",
+  "credit": "- [2-154688-A.ogg]: clip derived from CLICKING_MOUSE_1-2.aif (http://www.freesound.org/people/mistorcaveman/sounds/154688/) by mistorcaveman [CC0]",
+  "category": "mouse_click",
+  "sha256": "379af5afb8982ff914fd3a0a45e31c45441b47bc3b39efebd10cc61707d2efb4"
+ },
+ {
+  "file": "2-25292-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-25292-A-22.wav",
+  "credit": "- [2-25292-A.ogg]: clip derived from Bye_Bye_Claps_ses1.wav (http://www.freesound.org/people/freesound/sounds/25292/) by freesound [CC0]",
+  "category": "clapping",
+  "sha256": "a34f340fe36d0d55a5b47f69593e7f49d7ac59e68e26571f53784b79e37722eb"
+ },
+ {
+  "file": "2-25293-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-25293-A-22.wav",
+  "credit": "- [2-25293-A.ogg]: clip derived from Clap_ses2.wav (http://www.freesound.org/people/freesound/sounds/25293/) by freesound [CC0]",
+  "category": "clapping",
+  "sha256": "c8ddf76965ae2928c07e61d083825398c20ea06fe09d3a999c1a99492c771006"
+ },
+ {
+  "file": "2-76408-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-76408-A-22.wav",
+  "credit": "- [2-76408-A.ogg]: clip derived from Clap.mp3 (http://www.freesound.org/people/therabidfrog/sounds/76408/) by therabidfrog [CC0]",
+  "category": "clapping",
+  "sha256": "9e710284e17bfea6dd1c4850e0b9f72ba114e03520418be97a19da1a81eafbbc"
+ },
+ {
+  "file": "2-76408-B-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-76408-B-22.wav",
+  "credit": "- [2-76408-B.ogg]: clip derived from Clap.mp3 (http://www.freesound.org/people/therabidfrog/sounds/76408/) by therabidfrog [CC0]",
+  "category": "clapping",
+  "sha256": "6bfd7d486b4c298ddeeb6ac0278ae80c067194928a2f2a9673dd1bff2084db8f"
+ },
+ {
+  "file": "2-76408-C-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-76408-C-22.wav",
+  "credit": "- [2-76408-C.ogg]: clip derived from Clap.mp3 (http://www.freesound.org/people/therabidfrog/sounds/76408/) by therabidfrog [CC0]",
+  "category": "clapping",
+  "sha256": "57eca9070e8343193114d29f2b7e569e7617fd1384878eeef9481d621c826b50"
+ },
+ {
+  "file": "2-76408-D-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-76408-D-22.wav",
+  "credit": "- [2-76408-D.ogg]: clip derived from Clap.mp3 (http://www.freesound.org/people/therabidfrog/sounds/76408/) by therabidfrog [CC0]",
+  "category": "clapping",
+  "sha256": "0d4298f6b4df70ba5c69570564448deed802e566e821194753a319882c706e76"
+ },
+ {
+  "file": "2-87412-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-87412-A-24.wav",
+  "credit": "- [2-87412-A.ogg]: clip derived from woman cough.wav (http://www.freesound.org/people/bowlingballout/sounds/87412/) by bowlingballout [CC0]",
+  "category": "coughing",
+  "sha256": "39381ec4b3c6d22ffca0f344200e23e3830acd5fcca6c99c50fbf357deab2d60"
+ },
+ {
+  "file": "2-87794-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-87794-A-24.wav",
+  "credit": "- [2-87794-A.ogg]: clip derived from tos1(16.01.2009).ogg (http://www.freesound.org/people/aneolus/sounds/87794/) by aneolus [CC0]",
+  "category": "coughing",
+  "sha256": "404e4a1c21eb3296e3b317d27244ac7a5fcff11c88109f60265f973b4b797443"
+ },
+ {
+  "file": "2-87795-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-87795-A-24.wav",
+  "credit": "- [2-87795-A.ogg]: clip derived from tos2(16.01.2009).ogg (http://www.freesound.org/people/aneolus/sounds/87795/) by aneolus [CC0]",
+  "category": "coughing",
+  "sha256": "de50b4e44c3f1f88f44e18a74250068b3ef86cf240e5f1f3196dc709b1802330"
+ },
+ {
+  "file": "2-87799-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-87799-A-24.wav",
+  "credit": "- [2-87799-A.ogg]: clip derived from tos6(16.01.2009).ogg (http://www.freesound.org/people/aneolus/sounds/87799/) by aneolus [CC0]",
+  "category": "coughing",
+  "sha256": "8622b38aa1b5d9617257f44061d08b56f0d264e0b2b0e7fff8a435d9e4bd3a96"
+ },
+ {
+  "file": "2-98676-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-98676-A-24.wav",
+  "credit": "- [2-98676-A.ogg]: clip derived from distant cough.mp3 (http://www.freesound.org/people/TheWah/sounds/98676/) by TheWah [CC0]",
+  "category": "coughing",
+  "sha256": "2f0994190ebc5214e14e9e55684d9321695d273a609d4e8e4388601b42b15812"
+ },
+ {
+  "file": "3-118487-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-118487-A-26.wav",
+  "credit": "- [3-118487-A.ogg]: clip derived from FemaleLaughing.wav (http://www.freesound.org/people/morningfrost/sounds/118487/) by morningfrost [CC0]",
+  "category": "laughing",
+  "sha256": "252276ae67705b907d8346888c1d71ca4aa9cb20dde6a9b6ea15f4e2ff921f49"
+ },
+ {
+  "file": "3-119459-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-119459-A-26.wav",
+  "credit": "- [3-119459-A.ogg]: clip derived from Male Laughter.wav (http://www.freesound.org/people/Eneasz/sounds/119459/) by Eneasz [CC0]",
+  "category": "laughing",
+  "sha256": "157dc3eb648f0422b60fdfd02960ce9b61948d76338addab30981bb0755ee016"
+ },
+ {
+  "file": "3-125418-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-125418-A-24.wav",
+  "credit": "- [3-125418-A.ogg]: clip derived from Man Coughing.wav (http://www.freesound.org/people/jyoung20/sounds/125418/) by jyoung20 [CC0]",
+  "category": "coughing",
+  "sha256": "120275342f1cd23c1ace8f4c334dd7673b727821f9bdd9c710baff75c61123b4"
+ },
+ {
+  "file": "3-125548-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-125548-A-32.wav",
+  "credit": "- [3-125548-A.ogg]: clip derived from typing.wav (http://www.freesound.org/people/krissyeliot/sounds/125548/) by krissyeliot [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "786c0ab915c44c716dd70971fc8f80f0cc501164423095e3e5c97929b3796f7d"
+ },
+ {
+  "file": "3-130330-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-130330-A-22.wav",
+  "credit": "- [3-130330-A.ogg]: clip derived from Polite Clapping with no Yelling (http://www.freesound.org/people/dianadesim/sounds/130330/) by dianadesim [CC0]",
+  "category": "clapping",
+  "sha256": "2b08bf04f38ce08b05f00ab62eeccb5b8dd1996020ade19a1e8e8505783340b5"
+ },
+ {
+  "file": "3-132830-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-132830-A-32.wav",
+  "credit": "- [3-132830-A.ogg]: clip derived from Typing.MP3 (http://www.freesound.org/people/yiannoui/sounds/132830/) by yiannoui [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "d75fa250788f499ec7faa1c5ba8ee38eff4e66460f9b2a0b7f8aa26dc2f73e3a"
+ },
+ {
+  "file": "3-138114-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-138114-A-22.wav",
+  "credit": "- [3-138114-A.ogg]: clip derived from Small Crowd Clapping 2 (http://www.freesound.org/people/snakebarney/sounds/138114/) by snakebarney [CC0]",
+  "category": "clapping",
+  "sha256": "0dd59218eee6155a51d69b3f2a6d618550d55f56260bf12032b46dbdd3ca5d0b"
+ },
+ {
+  "file": "3-142604-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-142604-A-24.wav",
+  "credit": "- [3-142604-A.ogg]: clip derived from cough1.mp3 (http://www.freesound.org/people/loisgwenllian/sounds/142604/) by loisgwenllian [CC0]",
+  "category": "coughing",
+  "sha256": "6fb3161dd47d2f0807011dd52f807c90e8d0d2ab7de515cdcf2846e735c45c9c"
+ },
+ {
+  "file": "3-144510-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-144510-A-30.wav",
+  "credit": "- [3-144510-A.ogg]: clip derived from Door Knock - with urgency.wav (http://www.freesound.org/people/FreqMan/sounds/144510/) by FreqMan [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "c7fbb4cbda9d1f2950bf205212115a372b840382228c3baeb6451ae83366ee34"
+ },
+ {
+  "file": "3-146873-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-146873-A-24.wav",
+  "credit": "- [3-146873-A.ogg]: clip derived from Male sick cough (http://www.freesound.org/people/tgfcoder/sounds/146873/) by tgfcoder [CC0]",
+  "category": "coughing",
+  "sha256": "47c4721ef5cbeec84a67c294b06e14aa7c8a3df3be685fa3ec12ae71ddddf3ce"
+ },
+ {
+  "file": "3-149465-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-149465-A-22.wav",
+  "credit": "- [3-149465-A.ogg]: clip derived from clapping.wav (http://www.freesound.org/people/Clagnut/sounds/149465/) by Clagnut [CC0]",
+  "category": "clapping",
+  "sha256": "ee4fb4e272d455fba80256516334d4842a3d3206f3653fd5e3f37c42e1372bf1"
+ },
+ {
+  "file": "3-151089-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-151089-A-30.wav",
+  "credit": "- [3-151089-A.ogg]: clip derived from door knock 2.wav (http://www.freesound.org/people/ripper351/sounds/151089/) by ripper351 [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "77f3f8c26ea85756b565e142b920908a443bc95cc2b3e1e2546e7a69746bc06c"
+ },
+ {
+  "file": "3-154378-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-154378-A-30.wav",
+  "credit": "- [3-154378-A.ogg]: clip derived from door knock.wav (http://www.freesound.org/people/semccab/sounds/154378/) by semccab [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "1621d5c3bb3b77d5e24a13751cb53e5924578c71bd1617578e12cc525d949a67"
+ },
+ {
+  "file": "3-154781-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-154781-A-32.wav",
+  "credit": "- [3-154781-A.ogg]: clip derived from Keyboard Typing.wav (http://www.freesound.org/people/jpkweli/sounds/154781/) by jpkweli [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "b65a1cd87e450898f9d40e96ee329d9b06887151cdd782cc21bdfa49cfb17cb9"
+ },
+ {
+  "file": "3-155556-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-155556-A-31.wav",
+  "credit": "- [3-155556-A.ogg]: clip derived from Mouse Click 7.wav (http://www.freesound.org/people/BigKahuna360/sounds/155556/) by BigKahuna360 [CC0]",
+  "category": "mouse_click",
+  "sha256": "56000e917f3a0a68d1f1bace969a733e573655c8b9cd55153d0ab38ea63584ee"
+ },
+ {
+  "file": "3-155568-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-155568-A-32.wav",
+  "credit": "- [3-155568-A.ogg]: clip derived from Typing External Keyboard 2.wav (http://www.freesound.org/people/BigKahuna360/sounds/155568/) by BigKahuna360 [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "e7204b94b2ba3beebf31d92c3e9a27fde8129644669644746df9b76fda63d01f"
+ },
+ {
+  "file": "3-155570-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-155570-A-32.wav",
+  "credit": "- [3-155570-A.ogg]: clip derived from Typing Laptop Keyboard 1.wav (http://www.freesound.org/people/BigKahuna360/sounds/155570/) by BigKahuna360 [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "d9a50c67926f09ea4f9b1530182634ebf958f4cb17508ab1c2d3e89d93a73b37"
+ },
+ {
+  "file": "3-170312-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-170312-A-31.wav",
+  "credit": "- [3-170312-A.ogg]: clip derived from Mouseclick (http://www.freesound.org/people/ludde44/sounds/170312/) by ludde44 [CC0]",
+  "category": "mouse_click",
+  "sha256": "dcd791e1cc5390daa7b9a1019b6a150e81ad6fd8d32c4991311304112204e534"
+ },
+ {
+  "file": "3-180147-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-180147-A-30.wav",
+  "credit": "- [3-180147-A.ogg]: clip derived from Knock (http://www.freesound.org/people/TeamKill3r/sounds/180147/) by TeamKill3r [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "ce82be45dfc494abcefd7c0337d883d2ded12775dff29acc4de0b9a44b9a76e2"
+ },
+ {
+  "file": "3-181278-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-181278-A-22.wav",
+  "credit": "- [3-181278-A.ogg]: clip derived from applause 29.1.11.wav (http://www.freesound.org/people/toiletrolltube/sounds/181278/) by toiletrolltube [CC0]",
+  "category": "clapping",
+  "sha256": "97e2141a16f5144c1e9959f9e8783017f60c1f8b7d034d6f2a152ebfc0929ad5"
+ },
+ {
+  "file": "4-154443-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-154443-A-24.wav",
+  "credit": "- [4-154443-A.ogg]: clip derived from Cough 2.wav (http://www.freesound.org/people/ecfike/sounds/154443/) by ecfike [CC0]",
+  "category": "coughing",
+  "sha256": "a797267e864e22e93777a5822b91f029fe7dd0686003dec30e0fa708afca2e86"
+ },
+ {
+  "file": "4-155650-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-155650-A-24.wav",
+  "credit": "- [4-155650-A.ogg]: clip derived from Cough (http://www.freesound.org/people/poorenglishjuggler/sounds/155650/) by poorenglishjuggler [CC0]",
+  "category": "coughing",
+  "sha256": "40b7ab01d71f32d21b193d0a90b5f202264e82dff15a45e4b9e95e7d93f2bd64"
+ },
+ {
+  "file": "4-155650-B-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-155650-B-24.wav",
+  "credit": "- [4-155650-B.ogg]: clip derived from Cough (http://www.freesound.org/people/poorenglishjuggler/sounds/155650/) by poorenglishjuggler [CC0]",
+  "category": "coughing",
+  "sha256": "c52dc2cf771d93225ad071a05099a6a0ad37569b09d21d54ef15efae2b4fe6f0"
+ },
+ {
+  "file": "4-157296-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-157296-A-24.wav",
+  "credit": "- [4-157296-A.ogg]: clip derived from Coughing Cough.wav (http://www.freesound.org/people/husky70/sounds/157296/) by husky70 [CC0]",
+  "category": "coughing",
+  "sha256": "918b5180068c452637051ad4037ba51ad5e9d4c422dbbd2b99efe687d9219f42"
+ },
+ {
+  "file": "4-164243-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-164243-A-26.wav",
+  "credit": "- [4-164243-A.ogg]: clip derived from Young girl laughing uncontrollably.mp3 (http://www.freesound.org/people/caculo/sounds/164243/) by caculo [CC0]",
+  "category": "laughing",
+  "sha256": "558345f57ac5e2ec558fcf6011bdd1381df3eab7b6315463908856fa4b7a9db2"
+ },
+ {
+  "file": "4-167155-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-167155-A-32.wav",
+  "credit": "- [4-167155-A.ogg]: clip derived from Typing (http://www.freesound.org/people/DSPena/sounds/167155/) by DSPena [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "c95a4bcca8a2113cb7a20bd59d404919eb88f10dc23401815369a449a7f59344"
+ },
+ {
+  "file": "4-167571-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-167571-A-26.wav",
+  "credit": "- [4-167571-A.ogg]: clip derived from evil-laugh.wav (http://www.freesound.org/people/dlovere/sounds/167571/) by dlovere [CC0]",
+  "category": "laughing",
+  "sha256": "0384583066e8dd028d98ca571e55a99ef2a3ee158be227e241e167b577bb2955"
+ },
+ {
+  "file": "4-169726-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-169726-A-24.wav",
+  "credit": "- [4-169726-A.ogg]: clip derived from Cough! (http://www.freesound.org/people/qubodup/sounds/169726/) by qubodup [CC0]",
+  "category": "coughing",
+  "sha256": "ec8defa24843e95c9448fa7bcd3f619d032856856fbc892cf357e2890b903700"
+ },
+ {
+  "file": "4-177243-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-177243-A-32.wav",
+  "credit": "- [4-177243-A.ogg]: clip derived from Binaural keyboard touch-typing.wav (http://www.freesound.org/people/d_mcd/sounds/177243/) by d_mcd [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "e2163c61a24be93d31a3e6b1c87191f87eb0d7cebda85b110b7f2a115f0b86fa"
+ },
+ {
+  "file": "4-181599-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-181599-A-26.wav",
+  "credit": "- [4-181599-A.ogg]: clip derived from Laugh.wav (http://www.freesound.org/people/JulieBaka/sounds/181599/) by JulieBaka [CC0]",
+  "category": "laughing",
+  "sha256": "e414fc3ba7dea88437d0be3c0dd1101177cfcc0052e2a2b2cb8973cad984e178"
+ },
+ {
+  "file": "4-181707-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-181707-A-32.wav",
+  "credit": "- [4-181707-A.ogg]: clip derived from keyboarding1.wav (http://www.freesound.org/people/keweldog/sounds/181707/) by keweldog [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "62448717b3d141a1151db037583848723200c14b253297b8205d01d6c04fb23a"
+ },
+ {
+  "file": "4-181708-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-181708-A-32.wav",
+  "credit": "- [4-181708-A.ogg]: clip derived from keyboarding2.wav (http://www.freesound.org/people/keweldog/sounds/181708/) by keweldog [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "d136197cac1ecfea55c9d3faaad31f6b740132ba9f0e05b435ee33daa2eef3ff"
+ },
+ {
+  "file": "4-185613-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-185613-A-32.wav",
+  "credit": "- [4-185613-A.ogg]: clip derived from Computer Keyboard Typing (http://www.freesound.org/people/AldebaranCW/sounds/185613/) by AldebaranCW [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "e7c612cbd5ed3fa812dc1dcfc30af74670a6f9d4265a0d3e512396624a6eb7d6"
+ },
+ {
+  "file": "4-186518-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-186518-A-30.wav",
+  "credit": "- [4-186518-A.ogg]: clip derived from door-knock-open-close-wooden_close.wav (http://www.freesound.org/people/ragamuffin/sounds/186518/) by ragamuffin [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "20ac1b533d72043c8370ca5de40826e50d9a8c6cfaa098650e2044bda7ca12a0"
+ },
+ {
+  "file": "4-192068-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-192068-A-31.wav",
+  "credit": "- [4-192068-A.ogg]: clip derived from mouseclicks (http://www.freesound.org/people/OliGon/sounds/192068/) by OliGon [CC0]",
+  "category": "mouse_click",
+  "sha256": "fad199981761a1aa7392db104c045f6091986c26f549f6ef59d3f12425fd13dd"
+ },
+ {
+  "file": "4-195305-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-195305-A-31.wav",
+  "credit": "- [4-195305-A.ogg]: clip derived from Computer Mouse Clicks (http://www.freesound.org/people/YOH/sounds/195305/) by YOH [CC0]",
+  "category": "mouse_click",
+  "sha256": "f9b5643fb1c14e0927d00bca35e34d8ea1dc7cc92606f6210a1c753407c4efbc"
+ },
+ {
+  "file": "4-202298-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-202298-A-31.wav",
+  "credit": "- [4-202298-A.ogg]: clip derived from mouse_clicks.wav (http://www.freesound.org/people/gokiburi/sounds/202298/) by gokiburi [CC0]",
+  "category": "mouse_click",
+  "sha256": "e120e039333f2d013153a1da70f53fd8049dca03abf73aa0482125a1413446ff"
+ },
+ {
+  "file": "4-204612-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-204612-A-31.wav",
+  "credit": "- [4-204612-A.ogg]: clip derived from Mouse Click.wav (http://www.freesound.org/people/pikachu09/sounds/204612/) by pikachu09 [CC0]",
+  "category": "mouse_click",
+  "sha256": "b195ad3f28843f354d9335970d76ec5cf48e0316d0c581ffe1fd1a1d9075efe8"
+ },
+ {
+  "file": "4-204683-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-204683-A-31.wav",
+  "credit": "- [4-204683-A.ogg]: clip derived from Mouse clicks 2 (http://www.freesound.org/people/pikachu09/sounds/204683/) by pikachu09 [CC0]",
+  "category": "mouse_click",
+  "sha256": "c8a64c45294db7c69d9ecd6970ac44192e823bb2f3ae634e4c1e9586ea6e75d2"
+ },
+ {
+  "file": "4-210309-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-210309-A-31.wav",
+  "credit": "- [4-210309-A.ogg]: clip derived from 20131209_mouse clicks_OlympusLS10_xy.wav (http://www.freesound.org/people/Soundscape_Leuphana/sounds/210309/) by Soundscape_Leuphana [CC0]",
+  "category": "mouse_click",
+  "sha256": "d1589ab6428042ba88e78b3f11d199b39d9e40933cdf54d10fd0e7ac7f39f8fa"
+ },
+ {
+  "file": "4-261068-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-261068-A-30.wav",
+  "credit": "- [4-261068-A.ogg]: clip derived from Window_Knocking_Door_Interior-perspective_Exterior_Bang_Aggressive.wav (http://www.freesound.org/people/tompallant/sounds/261068/) by tompallant [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "5f9bef85798486a2a5cdf712ef24f5ef12e84858dc7708fd5478d713cb243548"
+ },
+ {
+  "file": "5-184871-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-184871-A-24.wav",
+  "credit": "- [5-184871-A.ogg]: clip derived from coughing (http://www.freesound.org/people/Eelke/sounds/184871/) by Eelke [CC0]",
+  "category": "coughing",
+  "sha256": "94215401f4f1c623c0fa515c44cd3d4940205302a69727b5467ad59f56654d74"
+ },
+ {
+  "file": "5-204604-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-204604-A-24.wav",
+  "credit": "- [5-204604-A.ogg]: clip derived from Cough (http://www.freesound.org/people/pikachu09/sounds/204604/) by pikachu09 [CC0]",
+  "category": "coughing",
+  "sha256": "a0246cf0d122038d7665c037f3c0f74dd5f4efe8334c4e4ab1b3aa94651c9b1f"
+ },
+ {
+  "file": "5-205090-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-205090-A-32.wav",
+  "credit": "- [5-205090-A.ogg]: clip derived from Typing 2.WAV (http://www.freesound.org/people/jadend2/sounds/205090/) by jadend2 [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "5a8f193f14fa649248b1d645ce6dae97f5c105015b3351ffaf86406e998c36d3"
+ },
+ {
+  "file": "5-208761-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-208761-A-24.wav",
+  "credit": "- [5-208761-A.ogg]: clip derived from Cough.wav (http://www.freesound.org/people/Harris85/sounds/208761/) by Harris85 [CC0]",
+  "category": "coughing",
+  "sha256": "8cbc33a3752174636694712e59a1c597615c7c8ad44fec7d005c343ffb1ed549"
+ },
+ {
+  "file": "5-209719-A-24.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-209719-A-24.wav",
+  "credit": "- [5-209719-A.ogg]: clip derived from Cough (http://www.freesound.org/people/Bramdv/sounds/209719/) by Bramdv [CC0]",
+  "category": "coughing",
+  "sha256": "b041042160b4b536fca9d9d0b06a3f820db280a7e8c66526544d2574bc0de744"
+ },
+ {
+  "file": "5-215005-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-215005-A-32.wav",
+  "credit": "- [5-215005-A.ogg]: clip derived from Computer Dell Keyboard Typing.wav (http://www.freesound.org/people/EthanolProductions/sounds/215005/) by EthanolProductions [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "b8c6b7a28f1523c4aa0a0261ed45dee934c5a8f2558893312d9d981bf1f92067"
+ },
+ {
+  "file": "5-219318-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-219318-A-31.wav",
+  "credit": "- [5-219318-A.ogg]: clip derived from Mouse Clicks.wav (http://www.freesound.org/people/joebro10/sounds/219318/) by joebro10 [CC0]",
+  "category": "mouse_click",
+  "sha256": "b98ad73cbc140b63e7b6bb37aab8974e2f60a357c07038ffdbacef1048fab8e6"
+ },
+ {
+  "file": "5-221567-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-221567-A-22.wav",
+  "credit": "- [5-221567-A.ogg]: clip derived from cheering and clapping crowd 2 (http://www.freesound.org/people/AlaskaRobotics/sounds/221567/) by AlaskaRobotics [CC0]",
+  "category": "clapping",
+  "sha256": "feac82061feabf0fbad0fae318ec3ec047ebbdf2b4fda6d4bc679fee319ffcac"
+ },
+ {
+  "file": "5-221568-A-22.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-221568-A-22.wav",
+  "credit": "- [5-221568-A.ogg]: clip derived from cheering and clapping crowd 1 (http://www.freesound.org/people/AlaskaRobotics/sounds/221568/) by AlaskaRobotics [CC0]",
+  "category": "clapping",
+  "sha256": "ecaafbc58de276019dc7f47fee77bb73d437c4583d6e32bbc023188f96e2401e"
+ },
+ {
+  "file": "5-223099-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-223099-A-32.wav",
+  "credit": "- [5-223099-A.ogg]: clip derived from Keyboard type and mouse click.WAV (http://www.freesound.org/people/beansqueso31/sounds/223099/) by beansqueso31 [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "d4189f4b4acc489e7bb8314685ebff687ccf8cdf7925d73a3aab1f30c40f44c4"
+ },
+ {
+  "file": "5-223099-B-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-223099-B-32.wav",
+  "credit": "- [5-223099-B.ogg]: clip derived from Keyboard type and mouse click.WAV (http://www.freesound.org/people/beansqueso31/sounds/223099/) by beansqueso31 [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "d247b713e188eb4185782cd0722b46db5fb0d6c5d315553a2ec96e924866f30d"
+ },
+ {
+  "file": "5-223103-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-223103-A-31.wav",
+  "credit": "- [5-223103-A.ogg]: clip derived from Mouse clicks.WAV (http://www.freesound.org/people/beansqueso31/sounds/223103/) by beansqueso31 [CC0]",
+  "category": "mouse_click",
+  "sha256": "e5a00c7f09302123faf9f94ba731413b8025566cdb818785169045e0248980c4"
+ },
+ {
+  "file": "5-223317-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-223317-A-31.wav",
+  "credit": "- [5-223317-A.ogg]: clip derived from mouse clicks.mp3 (http://www.freesound.org/people/philip1789/sounds/223317/) by philip1789 [CC0]",
+  "category": "mouse_click",
+  "sha256": "06b9f76858d5dd6ea5ecb6ee078e116355a1ad052e8eee41449ae7fd0430a867"
+ },
+ {
+  "file": "5-232802-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-232802-A-31.wav",
+  "credit": "- [5-232802-A.ogg]: clip derived from Mouse.wav (http://www.freesound.org/people/mariiao2/sounds/232802/) by mariiao2 [CC0]",
+  "category": "mouse_click",
+  "sha256": "0681d1b1f9da5e388d7112324a13d469f15852feeacbef626abf844c8b33b111"
+ },
+ {
+  "file": "5-234923-A-32.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-234923-A-32.wav",
+  "credit": "- [5-234923-A.ogg]: clip derived from Mechanical Keyboard Typing (http://www.freesound.org/people/Nmb910/sounds/234923/) by Nmb910 [CC0]",
+  "category": "keyboard_typing",
+  "sha256": "074d29a97388008bb7ca266b786f1b22552fc7bcac5d901625640b925aa8a101"
+ },
+ {
+  "file": "5-235644-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-235644-A-30.wav",
+  "credit": "- [5-235644-A.ogg]: clip derived from Door Knock.mp3 (http://www.freesound.org/people/Coonick/sounds/235644/) by Coonick [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "e8104799065c308f8a9c5909f088333ea88e1de05c5a08cf511e9c1387f25fc0"
+ },
+ {
+  "file": "5-237315-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-237315-A-31.wav",
+  "credit": "- [5-237315-A.ogg]: clip derived from Mouse.wav (http://www.freesound.org/people/nmarciniegasm/sounds/237315/) by nmarciniegasm [CC0]",
+  "category": "mouse_click",
+  "sha256": "30b69609851b9d382a4a087bd3bf8417a960f2efeb5e222fc111c7230952da96"
+ },
+ {
+  "file": "5-244526-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-244526-A-26.wav",
+  "credit": "- [5-244526-A.ogg]: clip derived from laugh.mp3 (http://www.freesound.org/people/smartxxd/sounds/244526/) by smartxxd [CC0]",
+  "category": "laughing",
+  "sha256": "d3165c0292b08ca116b10f3fcfe24978eefef40dcacb751723c13cf8816ffbd0"
+ },
+ {
+  "file": "5-244651-A-31.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-244651-A-31.wav",
+  "credit": "- [5-244651-A.ogg]: clip derived from Mouse - Clicks & Scroll Wheel.wav (http://www.freesound.org/people/mrfineppine/sounds/244651/) by mrfineppine [CC0]",
+  "category": "mouse_click",
+  "sha256": "7089cd08769ed70839b1c036048a8409b673a5210cf2fe73d069162823180d6d"
+ },
+ {
+  "file": "5-250026-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-250026-A-30.wav",
+  "credit": "- [5-250026-A.ogg]: clip derived from knocking and throbing at a roomdoor (http://www.freesound.org/people/hintringer/sounds/250026/) by hintringer [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "6d249f1a956ff78b494ddd919f2ff032f092e2ca0adccb47fef00e8cc03edf6d"
+ },
+ {
+  "file": "5-250026-B-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-250026-B-30.wav",
+  "credit": "- [5-250026-B.ogg]: clip derived from knocking and throbing at a roomdoor (http://www.freesound.org/people/hintringer/sounds/250026/) by hintringer [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "bf4afd0d31614ca48977c54525fd0655c9c9df13a0f4467557c308d4f41e888b"
+ },
+ {
+  "file": "5-251426-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-251426-A-30.wav",
+  "credit": "- [5-251426-A.ogg]: clip derived from pukanie1.wav (http://www.freesound.org/people/colo777/sounds/251426/) by colo777 [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "076bf69727d6ea75ecc891992f728b66deff2d4be6b68d636865ccc77841bdda"
+ },
+ {
+  "file": "5-251426-B-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-251426-B-30.wav",
+  "credit": "- [5-251426-B.ogg]: clip derived from pukanie1.wav (http://www.freesound.org/people/colo777/sounds/251426/) by colo777 [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "2738fe71989e18f2e8e0800c678793af2eeba6ca84551f8745f64d21e738ab81"
+ },
+ {
+  "file": "5-256512-A-30.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-256512-A-30.wav",
+  "credit": "- [5-256512-A.ogg]: clip derived from Knock on the door 2 (http://www.freesound.org/people/HunteR4708/sounds/256512/) by HunteR4708 [CC0]",
+  "category": "door_wood_knock",
+  "sha256": "df74f2bee45f36c528a27035f0a8b50c71b833a6e7c8c39f42a0f4448f968dbf"
+ },
+ {
+  "file": "5-259514-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-259514-A-26.wav",
+  "credit": "- [5-259514-A.ogg]: clip derived from Cackling Laugh.mp3 (http://www.freesound.org/people/fattirewhitey/sounds/259514/) by fattirewhitey [CC0]",
+  "category": "laughing",
+  "sha256": "bff4fba03e6137cd08b1f0eeb5512e238a047fbcd49d7de923d6d9262ad25296"
+ },
+ {
+  "file": "5-263775-A-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-263775-A-26.wav",
+  "credit": "- [5-263775-A.ogg]: clip derived from Laughing Man (http://www.freesound.org/people/scottemoil/sounds/263775/) by scottemoil [CC0]",
+  "category": "laughing",
+  "sha256": "3da4f9803fcd4044d76160ac5a4bcdbfc167f8422c6ca089e957be938d8b1dfe"
+ },
+ {
+  "file": "5-263775-B-26.wav",
+  "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-263775-B-26.wav",
+  "credit": "- [5-263775-B.ogg]: clip derived from Laughing Man (http://www.freesound.org/people/scottemoil/sounds/263775/) by scottemoil [CC0]",
+  "category": "laughing",
+  "sha256": "91ad833977880350aac446f5d3ea2b01cb307609d0e5b7f6fba821b57eeb3e2f"
+ }
+]

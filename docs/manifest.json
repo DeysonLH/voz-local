@@ -1,0 +1,537 @@
+{
+  "product": "Voz Local Desktop",
+  "version": "1.0.0",
+  "target": "Windows 11 x64, CPU, AVX2",
+  "framework": "net10.0-windows",
+  "runtime": "10.0.16 (self-contained)",
+  "sdk": "10.0.405",
+  "sdkUrl": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-x64.zip",
+  "sdkSHA512": "0f6f74b00a3a610520f722ae54ef00fdd5039df797eae23f42ed705a0d7d156759ca4aedbf888f5039d60d75e9a547e330e03e3f73a567a06c519fb09237c282",
+  "windows": [
+    ".NET Framework 4.8 (installer)",
+    "WASAPI",
+    "winsqlite3.dll",
+    "Win32 / COM",
+    "Microsoft C++ Runtime x64 (vcruntime140.dll, vcruntime140_1.dll, msvcp140.dll)"
+  ],
+  "packages": [
+    {
+      "name": "CommunityToolkit.HighPerformance",
+      "version": "8.4.2",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "2hmtrrU18x6NL3mbuAqwy0KpnoEEJOuK6sH5RKQfD/jHijn2pqvqBUC7WGy9dgNBL9BDA7eOC0kirsNPMp2f4Q==",
+      "nuget": "https://www.nuget.org/packages/CommunityToolkit.HighPerformance/8.4.2",
+      "archiveSHA512": "f5QKwN4SCeW/bko2lR0Vv8TeBijzHx+X4i2tCoVpLqIdhN9icRAlzJfleAM6/Kvts5g5QDEbGAFZjJFTHmOGsA==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "(c) .NET Foundation and Contributors. All rights reserved.",
+      "commit": "35dfe7b12da0e64384bfaec7ebc0883196a89f9f"
+    },
+    {
+      "name": "LLamaSharp",
+      "version": "1.1.2",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Direct",
+      "contentHash": "DUT3fxTXdXrDuoJymleW7EVKujU92P2/eXq/KLe6rP4uyKEl1Yji5ZE6CuSghaXzrcrCXG5NsXxF44OiBTZfww==",
+      "nuget": "https://www.nuget.org/packages/LLamaSharp/1.1.2",
+      "archiveSHA512": "H3erwTz6NGi3g/Wdma6b16sRLD3j3ml54hynEUfOfMVH6b/t0152oou33rh+mVqfHp3/da0xoXoDMzpmCGFt+A==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "MIT, SciSharp STACK 2026",
+      "commit": "c3eeebfeeb9dae4cbc52a17107cd751e6eccec2a"
+    },
+    {
+      "name": "LLamaSharp.Backend.Cpu",
+      "version": "1.1.2",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Direct",
+      "contentHash": "NdUbD6GrrzRYJLaaIg038kDsClILJmJK1vhJMK1kxsa0efeWWSNYmgnYnL62yv17yfh555VhpA5mMidubJlrBg==",
+      "nuget": "https://www.nuget.org/packages/LLamaSharp.Backend.Cpu/1.1.2",
+      "archiveSHA512": "lpP/iu8elRNg1TGTJuyMc1NvfU3gAEayjn1WHerdx60nLKey7P54a6E7ZwbWj1GyS+w2uVpc/krYcVWR0VkACg==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "Copyright 2023 The llama.cpp Authors. All rights reserved."
+    },
+    {
+      "name": "Microsoft.Bcl.AsyncInterfaces",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "Osa6UQkXbcAwUCKOUHQrIA+BhHp3y49IccCEE2ZYLwYbvdpPkIbrafd71Ry1psNLBz4pc729bbX1Gkrz/XVjFw==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.Bcl.AsyncInterfaces/11.0.1",
+      "archiveSHA512": "ep8gTH3hlAZ/VEeYP1I7cWTe/+29p5Sl+eWbl74CSAWmqvB83NBmZkGUcDSXZ2XQwjcOucSH0jEWTJ5gVP10CQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "Microsoft.Bcl.Memory",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "SIaRgk38vJVWEI2rjd1RnMHmMiaVlphqIIYtmUm+yKTyVr6ShCcpksQ9x9mKk8fYE8GaBlMc/U4oJOA3h2rdAQ==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.Bcl.Memory/11.0.1",
+      "archiveSHA512": "BqXm1NmILdhPNA3fYYGPcVqkFod6pCIaWT/TBv5MA4XaiOHGtkgFkAOL7FJJ2p2Y26crSo52DbBU3D3au9aBnw==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "Microsoft.Extensions.AI.Abstractions",
+      "version": "11.1.0",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "LM+MEQoOk7r+QPXSWPePg6WY9qYKLa2kDyzsV6lkpoMCSifrrO5+XlqFmOPKRnqRQKjssVznBtRc2KkAC9U23A==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/11.1.0",
+      "archiveSHA512": "lLH98ziYJJPYjcG+bHta8hdrV1ALp7xo1ZuWSTLkaj8Kjg63M47Ht7n41jiEoihT15Mk9yS8bd7qFKizDz4RlQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "ec513f282588f3913b27da41b51bca01c333b3a7"
+    },
+    {
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "mvuQFlzKlwR+g6igrL1So6G1IpOCDwbAHe46fMoynN1nE9G9QS8v6AZYiefkUYS0wq91kr69AgMufn0MuvvDig==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/11.0.1",
+      "archiveSHA512": "OSPL5udcm2yluWYMtXCDr+cq0IbWa1o359JPfJbtAUoKurizOyZ9A9y9WTDruBvFsx52A0jdyeEYrgma47BHAQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "j+PCC0f+zoadnp5WKUi3nEXgKRzT9YngpHyxxcYeWyf9HnJIbnOYRKXfLnrUwtDhwuBvIiBcNMTNxs7tdeWo/A==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/11.0.1",
+      "archiveSHA512": "XcVcDANgflc5j731Rot1qxoKKNltKeLVLPGoUlUTBhVjz+ZsY5IoHt9/1lpdw/HOraafO3tzNqphxyi1E1P2LQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime",
+      "version": "1.32.0",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Direct",
+      "contentHash": "3O3isLjl6ChjMvzZMt3in+uUymFxQK5+vd1UuSShmbUjHezHXgcze6KF5NquC/uPuL/++0CpI7qUBRrf+g1ezg==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.32.0",
+      "archiveSHA512": "fj2P9s5o2s5MvwwdDiCF4frwXUJed1gLh1wb0igCUnonbrvfoHMmAFtaj9atgYbBflcQtE3FQ6zGv/s75FQEsQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "fab30a46491a40f5e4c968b80e8a59acbbb91b53"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime.Managed",
+      "version": "1.32.0",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "ApCfJdeUnrO4v+9KWtxnm/Uk3UlzdbNqGb64uBXh85RToxYbW1COJM/avDj3INNTwfEE6LUIWaJIxov0YWNa1g==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime.Managed/1.32.0",
+      "archiveSHA512": "GdoOd9TOONvV5biTd3KLf5PLJHyjB3gh15rrDpxhGQjT+qJl8Yd5C1tN2lqrYW3f+ZNlbZbGMauPfZPid+mNKQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "fab30a46491a40f5e4c968b80e8a59acbbb91b53"
+    },
+    {
+      "name": "Microsoft.NETCore.App.Runtime.win-x64",
+      "version": "10.0.16",
+      "kind": "runtime pack",
+      "projects": [
+        "Desktop",
+        "Engine"
+      ],
+      "contentHash": "WtGHIv6W+EzhrYGCJbbIricSp/67LL28w/sX9GdPx39i39+kuRESaRaJAhBu/2KtOQxF0S7uWDI3KEuaTPlmcA==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.16",
+      "archiveSHA512": "gnVIqE78xDQTDYvgtPmXeD34YvMTOsNE31MFmnYTA3C+WtfW89ZOdaNaSsA44q5dKJwxEtxy1WKgVhJQmFxW9A==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "70751fcf866e05a69b085a8d9e233b5da81aef80"
+    },
+    {
+      "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+      "version": "10.0.16",
+      "kind": "runtime pack",
+      "projects": [
+        "Desktop"
+      ],
+      "contentHash": "eqQ7EBZmLiOzrxvFZYFP+VU9rscAKP1vRd2cmW9XcCRlupQp6QI+sbYOiP/cCM/Q9DqKfEAS6ZwNIhHUHQAbrw==",
+      "nuget": "https://www.nuget.org/packages/Microsoft.WindowsDesktop.App.Runtime.win-x64/10.0.16",
+      "archiveSHA512": "ypeUolAcxuzC9byZ7Aq3u5/PkYAfKZmcF3s/6awb+D7n3mfPvsY5IZOonfGu83vSWNVHLrO1FbjwBOuST2cTHQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "70751fcf866e05a69b085a8d9e233b5da81aef80"
+    },
+    {
+      "name": "NAudio.Core",
+      "version": "2.2.1",
+      "projects": [
+        "Core",
+        "Desktop"
+      ],
+      "kind": "Transitive",
+      "contentHash": "GgkdP6K/7FqXFo7uHvoqGZTJvW4z8g2IffhOO4JHaLzKCdDOUEzVKtveoZkCuUX8eV2HAINqi7VFqlFndrnz/g==",
+      "nuget": "https://www.nuget.org/packages/NAudio.Core/2.2.1",
+      "archiveSHA512": "mI1gc6likH9pDzLEsKolvj9X+2rMunEw8s5tdOUN7tSRJAoXI3Fd6Ise6xrWsHvW1EQaWPItb5AyYk6S3ljrew==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Mark Heath 2023"
+    },
+    {
+      "name": "NAudio.Wasapi",
+      "version": "2.2.1",
+      "projects": [
+        "Core",
+        "Desktop"
+      ],
+      "kind": "Direct",
+      "contentHash": "lFfXoqacZZe0WqNChJgGYI+XV/n/61LzPHT3C1CJp4khoxeo2sziyX5wzNYWeCMNbsWxFvT3b3iXeY1UYjBhZw==",
+      "nuget": "https://www.nuget.org/packages/NAudio.Wasapi/2.2.1",
+      "archiveSHA512": "AMvEdIEjdxknxt9rrzBkBSvoAYBBHUnMUHWF2B/q15k9h2q4wgPztluSBVoj3XIPrYys5OCNhND/14J7hyNqiQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Mark Heath 2023"
+    },
+    {
+      "name": "PdfPig",
+      "version": "0.1.16",
+      "projects": [
+        "Core",
+        "Desktop"
+      ],
+      "kind": "Direct",
+      "contentHash": "qQcbsNMYVY+K5ELptax2S8thNMk0+rSQq3H/KdYj3LLcko8yTCz8y5KIvsKxIyAuTN0ZYNnfsZkM+0EvxTwHVA==",
+      "nuget": "https://www.nuget.org/packages/PdfPig/0.1.16",
+      "archiveSHA512": "clPAR660u7oGMGO0+I4JAq3olrsbIcKO2m3JtAuOow+IbS62Pyfh00GFnG10Ngl2nizTS5+DsCSlndW6sLvNBQ==",
+      "license": "Apache-2.0",
+      "redistributed": true,
+      "attribution": "UglyToad",
+      "commit": "a7bb35662bbbf405efddad50aedc9bcdcf515afc"
+    },
+    {
+      "name": "System.Diagnostics.DiagnosticSource",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "ZoXxzRlqESIeIQTa849ROokip2026g20rvyfA5ogrOmhrxXqn7Sqs8Y2iI2vlVVBxACbKlGmIdxGGeRYlauikA==",
+      "nuget": "https://www.nuget.org/packages/System.Diagnostics.DiagnosticSource/11.0.1",
+      "archiveSHA512": "wP03pKKXr5G6DSyehywi9i/9P5vQgr0dwbVUxkyLzgKenrvVerK8t5W/mdqE/P3Jq7NfubXpA0IWs3EZK7CQFA==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "System.Interactive.Async",
+      "version": "7.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "oL1iox7sAJL8i+muGzVMQjDB0axQgOoT5CkwYdap8cQJMkWDWMRErNqhOcZkn31+aKr/uCfgMEdhUARCU4G7gg==",
+      "nuget": "https://www.nuget.org/packages/System.Interactive.Async/7.0.1",
+      "archiveSHA512": "HFDj6g3SfkvF9qhMaus/B3k5WYvDw+Q4sbK846nsvH09+9baAWqrM9x4iYaQT4B9PpLWybOLWq4dloe39GiEVQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "Copyright (c) .NET Foundation and Contributors.",
+      "commit": "96eed184a84471105d5d701a99e0b98629703d3f"
+    },
+    {
+      "name": "System.Linq.Async",
+      "version": "7.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "gwQtBHVY/WgqWgAYSe4JspXR+f1FvMbVIW4ixsJpGV/Kj8Nun3zp1ajIdvCWfmac8ektJGVLiJ/OR8JU9nZnMg==",
+      "nuget": "https://www.nuget.org/packages/System.Linq.Async/7.0.1",
+      "archiveSHA512": "dLNKp08urdNtNbHCiCUK+MojsmEwKHmS7BjKCAKowEWBwM5SBRbFm0JLdtOcmRdiiVgEz2p+NjyPdbYmQYY68A==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "Copyright (c) .NET Foundation and Contributors.",
+      "commit": "96eed184a84471105d5d701a99e0b98629703d3f"
+    },
+    {
+      "name": "System.Linq.AsyncEnumerable",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "5yDifEHkKDCiMvBAH+GZ8Nc8cIhzwiDgskWXERKRudE7uy0pv0XfPx1mDeV9KRpcSD9FpQGviyClV2NvDIbZUw==",
+      "nuget": "https://www.nuget.org/packages/System.Linq.AsyncEnumerable/11.0.1",
+      "archiveSHA512": "RiXwPCKyV94uf24wYuokuZaR3CHla0CD/dgqYk6F2lSjLP/jGNszNXC90taAwWGMDnD0vMA5qQpcy+0ZU31Blw==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "System.Numerics.Tensors",
+      "version": "11.0.1",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "uPSmX+cg54OfWRVcMgadiGC7UaZ4GE06YraiR0AFKbwafCq95qCJq+apW7BU2cgN3CDp4jJhKNCStTukRSeX9Q==",
+      "nuget": "https://www.nuget.org/packages/System.Numerics.Tensors/11.0.1",
+      "archiveSHA512": "FpHW+hNibqFSd0ukCtmyhsyDrlu1iKH74f3Qeal3XL/0GFBZ5/tZDPbfF0T1aCJN3rgW/XIVZVEdKEsHEq/nzw==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "© Microsoft Corporation. All rights reserved.",
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+    },
+    {
+      "name": "Whisper.net",
+      "version": "1.9.6",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Direct",
+      "contentHash": "Kk/X4OZiDGbw2f/5e8oApZLSSCu1CK+t6yOUBIHsyrt/kID6KtbzHU2Us75Dqr7XUOE+sLWQFgXM2FxtNnebYA==",
+      "nuget": "https://www.nuget.org/packages/Whisper.net/1.9.6",
+      "archiveSHA512": "GF/gCvz/9D4RkW1C7mSu+Ilczl0whOBHcHVkVCTxgR1DQJ8ybuWdQLOVl0dQ42wJMV9a3jjLFoiH9ocQ3BesjQ==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "Sandro Hanea",
+      "commit": "eb7fdccbe5cfd3ad2102f7360aed8621c0ea4902"
+    },
+    {
+      "name": "Whisper.net.Runtime",
+      "version": "1.9.6",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Direct",
+      "contentHash": "YmRfBHmpNnt8WD8PKYCXE56eTxMADIEU6wvPWlvQZSAA/pfu2wMo4qxmToRYD6saxbSEj30iMhfWE2PfiKzgbQ==",
+      "nuget": "https://www.nuget.org/packages/Whisper.net.Runtime/1.9.6",
+      "archiveSHA512": "VYY40yrPOjFja0Sd17xX4uxO2CWwvOF1GSk2oQNSu3MeH6Z1N4AdxA11GSknRxqddUEduH6FjxvaAq7nnVmV9Q==",
+      "license": "MIT",
+      "redistributed": true,
+      "attribution": "Sandro Hanea"
+    },
+    {
+      "name": "Whisper.net.Runtime.Metal",
+      "version": "1.9.6",
+      "projects": [
+        "Engine"
+      ],
+      "kind": "Transitive",
+      "contentHash": "G/iYzXgAcUxzr93IYvGFi+oLAbUnZzdNn1u7wmRz96dGeIQX/jGyJQGQ9isVH6YYofhDJK/gxfBAWst5uOJVDQ==",
+      "nuget": "https://www.nuget.org/packages/Whisper.net.Runtime.Metal/1.9.6",
+      "archiveSHA512": "mtB/1YBD9db/GiDQeFy6fDr4CzMVXP2QJ10vM5inYsI9FXrxyj+XcNAHWrW+XuVoB+OTKBgYTGs1VU15EqWLTQ==",
+      "license": "MIT",
+      "redistributed": false,
+      "attribution": "Sandro Hanea"
+    }
+  ],
+  "nugetHashEncoding": "base64",
+  "models": [
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "bytes": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "license": "apache-2.0",
+      "bundled": true
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "bytes": 491400032,
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "apache-2.0",
+      "bundled": false
+    },
+    {
+      "repo": "ggerganov/whisper.cpp",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "file": "ggml-tiny-q5_1.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-tiny-q5_1.bin",
+      "name": "ggml-tiny-q5_1.bin",
+      "bytes": 32152673,
+      "sha256": "818710568da3ca15689e31a743197b520007872ff9576237bda97bd1b469c3d7",
+      "license": "mit",
+      "bundled": false
+    },
+    {
+      "repo": "ggerganov/whisper.cpp",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "file": "ggml-base-q5_1.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base-q5_1.bin",
+      "name": "ggml-base-q5_1.bin",
+      "bytes": 59707625,
+      "sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+      "license": "mit",
+      "bundled": true
+    },
+    {
+      "repo": "ggerganov/whisper.cpp",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "file": "ggml-small-q5_1.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin",
+      "name": "ggml-small-q5_1.bin",
+      "bytes": 190085487,
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+      "license": "mit",
+      "bundled": false
+    },
+    {
+      "repo": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+      "file": "onnx/model_quantized.onnx",
+      "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx",
+      "name": "model_quantized.onnx",
+      "bytes": 92361116,
+      "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+      "license": "apache-2.0",
+      "bundled": true
+    },
+    {
+      "repo": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+      "file": "voices/em_alex.bin",
+      "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/em_alex.bin",
+      "name": "em_alex.bin",
+      "bytes": 522240,
+      "sha256": "27809e9eafdcbcfff90a3016c697568676531de2a2c39cee29c96c7bd6b83e95",
+      "license": "apache-2.0",
+      "bundled": true
+    },
+    {
+      "repo": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+      "file": "voices/em_santa.bin",
+      "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/em_santa.bin",
+      "name": "em_santa.bin",
+      "bytes": 522240,
+      "sha256": "ad43b774e1ca24d05c6161297d8aeb770ac3d29bb95daf516727af5f7d543683",
+      "license": "apache-2.0",
+      "bundled": true
+    },
+    {
+      "repo": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+      "file": "tokenizer.json",
+      "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/tokenizer.json",
+      "name": "tokenizer.json",
+      "bytes": 3497,
+      "sha256": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34",
+      "license": "apache-2.0",
+      "bundled": true
+    },
+    {
+      "repo": "rhasspy/piper-voices",
+      "revision": "c6f97394e50f7b497d4c739188a49a0f1b532767",
+      "file": "es/es_MX/ald/medium/es_MX-ald-medium.onnx",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/es/es_MX/ald/medium/es_MX-ald-medium.onnx",
+      "name": "es_MX-ald-medium.onnx",
+      "bytes": 63221984,
+      "sha256": "6ca4b9bc22b3fa19792c212822186fa0f34cb73c1bdced6be83e4038aa946e10",
+      "license": "MIT (repositorio), Unlicense (datos de voz)",
+      "bundled": false
+    },
+    {
+      "repo": "rhasspy/piper-voices",
+      "revision": "c6f97394e50f7b497d4c739188a49a0f1b532767",
+      "file": "es/es_MX/ald/medium/es_MX-ald-medium.onnx.json",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/es/es_MX/ald/medium/es_MX-ald-medium.onnx.json",
+      "name": "es_MX-ald-medium.onnx.json",
+      "bytes": 6173,
+      "sha256": "94bd0137c7736b2b13ec5c04943e4a0a121b2793ad4bf20c64d625365839edc9",
+      "license": "MIT (repositorio), Unlicense (datos de voz)",
+      "bundled": false
+    },
+    {
+      "repo": "rhasspy/piper-voices",
+      "revision": "c6f97394e50f7b497d4c739188a49a0f1b532767",
+      "file": "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+      "name": "es_ES-davefx-medium.onnx",
+      "bytes": 63221984,
+      "sha256": "d2c9224e122321aac3c33343957fff4d0f465226cb74c66b0f520ca3f8c0dd07",
+      "license": "MIT (repositorio), CC0 (datos de voz)",
+      "bundled": true
+    },
+    {
+      "repo": "rhasspy/piper-voices",
+      "revision": "c6f97394e50f7b497d4c739188a49a0f1b532767",
+      "file": "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json",
+      "name": "es_ES-davefx-medium.onnx.json",
+      "bytes": 6175,
+      "sha256": "7d82d069eccca0f87963bd23c33166fe1ef6d24a6b231543931bfe692397f256",
+      "license": "MIT (repositorio), CC0 (datos de voz)",
+      "bundled": true
+    }
+  ],
+  "bundledModelBytes": 1333665613,
+  "modelVerification": "SHA-256",
+  "voices": {
+    "bank": "Voices/phrases.json",
+    "sha256": "fbb524f74d8797b43052e59b6f33de277e003c557424a5296e6adb5c6d3a8de8",
+    "cachedSentences": 144,
+    "profiles": [
+      {
+        "name": "Profesional",
+        "em_alex": 0.68,
+        "em_santa": 0.32,
+        "speed": 0.96
+      },
+      {
+        "name": "Amigo",
+        "em_alex": 1,
+        "em_santa": 0,
+        "speed": 1.04
+      },
+      {
+        "name": "Ejecutivo",
+        "em_alex": 0.13,
+        "em_santa": 0.87,
+        "speed": 1.01
+      }
+    ]
+  },
+  "authenticode": false
+}

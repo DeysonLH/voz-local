@@ -1,0 +1,128 @@
+[
+ {
+  "voice": "Profesional",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 16.15,
+  "peakMiB": 226.51,
+  "seconds": 3.175,
+  "rtf": 5.087
+ },
+ {
+  "voice": "Profesional",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 5.342,
+  "peakMiB": 226.51,
+  "seconds": 1.75,
+  "rtf": 3.053
+ },
+ {
+  "voice": "Amigo",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 9.116,
+  "peakMiB": 225.93,
+  "seconds": 3.025,
+  "rtf": 3.014
+ },
+ {
+  "voice": "Amigo",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 3.386,
+  "peakMiB": 225.93,
+  "seconds": 1.625,
+  "rtf": 2.084
+ },
+ {
+  "voice": "Ejecutivo",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 10.279,
+  "peakMiB": 228.31,
+  "seconds": 3.1,
+  "rtf": 3.316
+ },
+ {
+  "voice": "Ejecutivo",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 3.034,
+  "peakMiB": 228.31,
+  "seconds": 1.675,
+  "rtf": 1.811
+ },
+ {
+  "voice": "Alex",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 7.591,
+  "peakMiB": 227.7,
+  "seconds": 3.1,
+  "rtf": 2.449
+ },
+ {
+  "voice": "Alex",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 2.763,
+  "peakMiB": 227.7,
+  "seconds": 1.675,
+  "rtf": 1.65
+ },
+ {
+  "voice": "Santa",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 7.885,
+  "peakMiB": 228.64,
+  "seconds": 3.15,
+  "rtf": 2.503
+ },
+ {
+  "voice": "Santa",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 2.868,
+  "peakMiB": 228.64,
+  "seconds": 1.675,
+  "rtf": 1.712
+ },
+ {
+  "voice": "Ald",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 3.315,
+  "peakMiB": 181.41,
+  "seconds": 3.135,
+  "rtf": 1.058
+ },
+ {
+  "voice": "Ald",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 0.433,
+  "peakMiB": 181.41,
+  "seconds": 1.683,
+  "rtf": 0.257
+ },
+ {
+  "voice": "Dave",
+  "index": 0,
+  "text": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 3.055,
+  "peakMiB": 177.0,
+  "seconds": 2.496,
+  "rtf": 1.224
+ },
+ {
+  "voice": "Dave",
+  "index": 1,
+  "text": "Abre la calculadora.",
+  "latency": 0.339,
+  "peakMiB": 177.0,
+  "seconds": 1.556,
+  "rtf": 0.218
+ }
+]

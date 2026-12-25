@@ -1,0 +1,206 @@
+[
+ {
+  "name": "Inicio sin captura y sin motores",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 647
+ },
+ {
+  "name": "Capas vectoriales y reloj visible",
+  "ok": true,
+  "detail": "10",
+  "elapsedMs": 664
+ },
+ {
+  "name": "Atajo reservable y liberado en Windows",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 668
+ },
+ {
+  "name": "Atajo de parada reservable y liberado en Windows",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 685
+ },
+ {
+  "name": "Conflicto de atajos rechazado",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 688
+ },
+ {
+  "name": "Paso de bienvenida 1",
+  "ok": true,
+  "detail": "Bienvenido a J.A.R.V.I.S.",
+  "elapsedMs": 1142
+ },
+ {
+  "name": "Lite aplica voz, hilos y límite",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 1154
+ },
+ {
+  "name": "Paso de bienvenida 2",
+  "ok": true,
+  "detail": "Modelos locales",
+  "elapsedMs": 1360
+ },
+ {
+  "name": "Paso de bienvenida 3",
+  "ok": true,
+  "detail": "Voz y pronunciación",
+  "elapsedMs": 1761
+ },
+ {
+  "name": "Elección de voz sin encender el micrófono",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 1767
+ },
+ {
+  "name": "Paso de bienvenida 4",
+  "ok": true,
+  "detail": "Escucha y palmadas",
+  "elapsedMs": 2069
+ },
+ {
+  "name": "Sensibilidad personalizable",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2072
+ },
+ {
+  "name": "Paso de bienvenida 5",
+  "ok": true,
+  "detail": "A tu manera",
+  "elapsedMs": 2228
+ },
+ {
+  "name": "Paso de bienvenida 6",
+  "ok": true,
+  "detail": "Carpetas autorizadas",
+  "elapsedMs": 2402
+ },
+ {
+  "name": "Paso de bienvenida 7",
+  "ok": true,
+  "detail": "Una primera conversación",
+  "elapsedMs": 2544
+ },
+ {
+  "name": "Consulta real de hora en bienvenida",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2925
+ },
+ {
+  "name": "El formulario bloquea el atajo reservado",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2928
+ },
+ {
+  "name": "Navegación atrás",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2950
+ },
+ {
+  "name": "Fin de configuración",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2992
+ },
+ {
+  "name": "Preferencias leídas desde SQLite",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3020
+ },
+ {
+  "name": "Guardar ejemplo Programación",
+  "ok": true,
+  "detail": "Rutina preparada. Pulsa Guardar cambios para aplicarla.",
+  "elapsedMs": 3324
+ },
+ {
+  "name": "Guardar ejemplo Estudio",
+  "ok": true,
+  "detail": "Rutina preparada. Pulsa Guardar cambios para aplicarla.",
+  "elapsedMs": 3338
+ },
+ {
+  "name": "Guardar ejemplo Buenos días",
+  "ok": true,
+  "detail": "Rutina preparada. Pulsa Guardar cambios para aplicarla.",
+  "elapsedMs": 3351
+ },
+ {
+  "name": "Editar rutina y expandir en dos pasos",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3384
+ },
+ {
+  "name": "Rutinas persistentes",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3434
+ },
+ {
+  "name": "Rutina ejecutada desde el campo de texto",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3680
+ },
+ {
+  "name": "Modo compacto",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3880
+ },
+ {
+  "name": "Sin temporizador al reducir animaciones en espera",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 4122
+ },
+ {
+  "name": "Escala del HUD durante sonido y saludo reales",
+  "ok": true,
+  "detail": "54 de 102 lecturas con expansión, escala máxima 1.002475",
+  "elapsedMs": 7956
+ },
+ {
+  "name": "Saludo servido sin motor",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 7962
+ },
+ {
+  "name": "Reloj de HUD cerrado en segundo plano",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 8068
+ },
+ {
+  "name": "Muestra vocal completa desde el banco",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 11495
+ },
+ {
+  "name": "Respuesta del despachador WPF con Qwen activo",
+  "ok": true,
+  "detail": "49 lecturas, intervalo máximo 143 ms",
+  "elapsedMs": 14400
+ },
+ {
+  "name": "Parada desde el botón durante inferencia",
+  "ok": true,
+  "detail": "178 ms incluida espera de 60 ms",
+  "elapsedMs": 14404
+ }
+]

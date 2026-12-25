@@ -1,0 +1,198 @@
+[
+ {
+  "voice": "Profesional",
+  "words": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 6.24,
+  "peak": 228.36,
+  "seconds": 3.17
+ },
+ {
+  "voice": "Profesional",
+  "words": "Abre la calculadora.",
+  "latency": 2.356,
+  "peak": 228.36,
+  "seconds": 1.75
+ },
+ {
+  "voice": "Profesional",
+  "words": "Abre Gúgol Cróm.",
+  "latency": 1.388,
+  "peak": 228.36,
+  "seconds": 1.52
+ },
+ {
+  "voice": "Profesional",
+  "words": "¿Qué hora es?",
+  "latency": 0.98,
+  "peak": 228.36,
+  "seconds": 1.15
+ },
+ {
+  "voice": "Profesional",
+  "words": "Busca el archivo Academi Go.",
+  "latency": 2.161,
+  "peak": 228.36,
+  "seconds": 2.17
+ },
+ {
+  "voice": "Profesional",
+  "words": "Baja el volumen al treinta por ciento.",
+  "latency": 2.692,
+  "peak": 229.6,
+  "seconds": 2.8
+ },
+ {
+  "voice": "Profesional",
+  "words": "Abre Víshual Estudio Cód.",
+  "latency": 1.932,
+  "peak": 229.6,
+  "seconds": 2.05
+ },
+ {
+  "voice": "Profesional",
+  "words": "Muéstrame los archivos de descargas.",
+  "latency": 2.297,
+  "peak": 229.6,
+  "seconds": 2.42
+ },
+ {
+  "voice": "Profesional",
+  "words": "Crea una carpeta llamada Proyecto Visión.",
+  "latency": 2.733,
+  "peak": 235.49,
+  "seconds": 2.92
+ },
+ {
+  "voice": "Profesional",
+  "words": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 2.912,
+  "peak": 238.66,
+  "seconds": 3.08
+ },
+ {
+  "voice": "Profesional",
+  "words": "Tengo una reunión el lunes a las nueve y media.",
+  "latency": 2.977,
+  "peak": 241.05,
+  "seconds": 3.17
+ },
+ {
+  "voice": "Profesional",
+  "words": "Explícame cómo funciona la energía solar.",
+  "latency": 2.774,
+  "peak": 241.05,
+  "seconds": 2.95
+ },
+ {
+  "voice": "Profesional",
+  "words": "Detente.",
+  "latency": 0.888,
+  "peak": 241.05,
+  "seconds": 1.1
+ },
+ {
+  "voice": "Profesional",
+  "words": "Cancela.",
+  "latency": 1.15,
+  "peak": 241.05,
+  "seconds": 1.07
+ },
+ {
+  "voice": "Dave",
+  "words": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "latency": 1.362,
+  "peak": 173.33,
+  "seconds": 2.64
+ },
+ {
+  "voice": "Dave",
+  "words": "Abre la calculadora.",
+  "latency": 0.145,
+  "peak": 173.33,
+  "seconds": 1.49
+ },
+ {
+  "voice": "Dave",
+  "words": "Abre Gúgol Cróm.",
+  "latency": 0.142,
+  "peak": 173.33,
+  "seconds": 1.4
+ },
+ {
+  "voice": "Dave",
+  "words": "¿Qué hora es?",
+  "latency": 0.109,
+  "peak": 173.33,
+  "seconds": 1.11
+ },
+ {
+  "voice": "Dave",
+  "words": "Busca el archivo Academi Go.",
+  "latency": 0.178,
+  "peak": 173.33,
+  "seconds": 1.85
+ },
+ {
+  "voice": "Dave",
+  "words": "Baja el volumen al treinta por ciento.",
+  "latency": 0.256,
+  "peak": 173.33,
+  "seconds": 2.6
+ },
+ {
+  "voice": "Dave",
+  "words": "Abre Víshual Estudio Cód.",
+  "latency": 0.197,
+  "peak": 173.33,
+  "seconds": 1.81
+ },
+ {
+  "voice": "Dave",
+  "words": "Muéstrame los archivos de descargas.",
+  "latency": 0.249,
+  "peak": 180.36,
+  "seconds": 2.22
+ },
+ {
+  "voice": "Dave",
+  "words": "Crea una carpeta llamada Proyecto Visión.",
+  "latency": 0.281,
+  "peak": 180.36,
+  "seconds": 2.51
+ },
+ {
+  "voice": "Dave",
+  "words": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.273,
+  "peak": 184.95,
+  "seconds": 2.6
+ },
+ {
+  "voice": "Dave",
+  "words": "Tengo una reunión el lunes a las nueve y media.",
+  "latency": 0.268,
+  "peak": 190.11,
+  "seconds": 2.58
+ },
+ {
+  "voice": "Dave",
+  "words": "Explícame cómo funciona la energía solar.",
+  "latency": 0.288,
+  "peak": 191.94,
+  "seconds": 2.82
+ },
+ {
+  "voice": "Dave",
+  "words": "Detente.",
+  "latency": 0.109,
+  "peak": 191.94,
+  "seconds": 1.02
+ },
+ {
+  "voice": "Dave",
+  "words": "Cancela.",
+  "latency": 0.109,
+  "peak": 191.94,
+  "seconds": 0.96
+ }
+]

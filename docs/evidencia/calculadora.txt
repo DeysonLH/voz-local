@@ -1,0 +1,23 @@
+145 aplicaciones en 2745 ms.
+Visual Studio Code · Visual Studio Code (Exe, Code)
+NetBeans · NetBeans (Exe, netbeans64)
+Chrome · 
+Microsoft Edge · Microsoft Edge (Exe, msedge)
+Word · Word (Exe, WINWORD)
+Excel · Excel (Exe, EXCEL)
+PowerPoint · PowerPoint (Exe, POWERPNT)
+SSMS · SQL Server Management Studio (Exe, SSMS)
+MySQL Workbench · MySQL Workbench (Exe, MySQLWorkbench)
+Calculadora · Calculadora (Packaged, CalculatorApp)
+Bloc de notas · Bloc de notas (Packaged, notepad)
+Explorador · Explorador de archivos (Explorer, explorer)
+Configuración · Configuración de Windows (Settings, SystemSettings)
+Terminal · Terminal (Packaged, WindowsTerminal)
+Navegador · Microsoft Edge (Exe, msedge)
+Quedan 1.9 GiB de 7.4 GiB de memoria. Windows 11 x64, compilación 26300. AMD Ryzen 3 4300U with Radeon Graphics, 4 hilos y 7.4 GiB de RAM utilizables.
+Windows informa Internet True
+Calculadora está en ejecución. 942 ms.
+Ventana verificada tras 1283 ms.
+Listo.
+Listo.
+Solicité el cierre. Revisa si hay cambios pendientes de guardar.

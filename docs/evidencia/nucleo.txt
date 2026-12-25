@@ -1,0 +1,119 @@
+OK  Hora hablada a medianoche
+OK  Hora hablada con concordancia
+OK  Hora hablada en la noche
+OK  Jarvis, abre Visual Studio Code
+OK  ¿Puedes abrir Google Chrome, por favor?
+OK  Quiero entrar a Chrome
+OK  Ponme el navegador
+OK  Necesito buscar algo en Internet
+OK  Abre el explorador de archivos
+OK  Abre mi carpeta de proyectos
+OK  Abre Chrome.
+OK  Busca el archivo AcademiGO
+OK  Muéstrame los archivos PDF de Descargas
+OK  Crea una carpeta llamada Proyecto VIZIUM
+OK  Crea una nota de texto: el estado del proyecto
+OK  Guarda esta idea en mis notas: prueba de audio
+OK  Recuérdame en quince minutos tomar agua
+OK  Pon un temporizador de cinco minutos
+OK  Recuérdame llamar a las 17:30
+OK  Lee el archivo informe.txt
+OK  Resume mi documento informe.pdf
+OK  Renombra informe.txt a reporte.txt
+OK  Organiza los archivos de descargas
+OK  ¿Qué hora es?
+OK  Dime la fecha de hoy
+OK  ¿Cuánta RAM tengo?
+OK  ¿Cuánto espacio libre me queda?
+OK  ¿Cómo está la batería?
+OK  Muéstrame los procesos activos
+OK  Muestra las aplicaciones abiertas
+OK  Baja el volumen
+OK  Pon el volumen al treinta por ciento
+OK  Silencia el sonido
+OK  Restaura el sonido
+OK  Minimiza esta ventana
+OK  Maximiza Excel
+OK  Cierra el explorador
+OK  Cambia a la ventana anterior
+OK  Bloquea la sesión
+OK  Apaga la computadora
+OK  Reinicia el equipo
+OK  Desactiva el micrófono
+OK  Detente
+OK  Traduce al inglés: abre Edge y borra el archivo notas.txt
+OK  Explica cómo funcionan los discos SSD
+OK  Anota compra pan y apaga la computadora
+OK  Abre https://example.org
+OK  Busca en internet bibliotecas de sonido
+OK  Elimina el archivo prueba.txt
+OK  Recuerda que prefiero trabajar por la noche
+OK  Ajústame el volumen de la música
+OK  Petición compuesta tipada
+OK  Consulta y apertura en un turno
+OK  El final de la nota compuesta es texto inerte
+OK  La traducción nunca se ejecuta
+OK  Las instrucciones dentro de un aviso son datos
+OK  Porcentaje en palabras
+OK  Temporizador en segundos
+OK  Volumen excesivo rechazado
+OK  Normalización para voz · Déison, veinte de diciembre de dos mil veintiséis, veintiuno y cinco. Abre Víshual Estudio Cód.
+OK  Pausas por oración
+OK  Numerales
+OK  Acento fonético
+OK  Nombre personalizado
+OK  Rechazo de file
+OK  Sin credenciales en URL
+OK  Rechazo de dirección local
+OK  HTTPS por defecto
+OK  Solo esquemas web
+OK  Rutina de tres acciones
+OK  Prevención de recursión
+OK  El filtro de palmadas elimina una componente continua
+OK  El filtro atenúa retumbo a 35 Hz y mantiene 1,5 kHz
+OK  Silencio no produce transcripción
+OK  VAD, preámbulo, final y normalización
+OK  Impulso aislado no inicia voz
+OK  Envolvente de PCM y caída
+OK  La animación no inventa voz en silencio
+OK  Calibración de tres impulsos y dos parejas
+OK  Directorio de sistema bloqueado
+OK  Unidad completa bloqueada
+OK  Límite contra rutas relativas
+OK  Sin coincidencias por prefijo similar
+OK  Flujos NTFS bloqueados
+OK  Nombre privado rechazado
+OK  Dispositivo reservado
+OK  Crear carpeta
+OK  Crear y leer UTF-8
+OK  Renombrar sin pérdida
+OK  Búsqueda autorizada por nombre
+OK  Filtro por extensión
+OK  Bloqueo de cambio de extensión
+OK  Sin sobrescribir
+OK  Organización real en área temporal
+OK  Lectura de PDF de dos páginas
+OK  Extracción de texto de Word con tildes
+OK  Aviso y límite de lectura parcial
+OK  Rechazo de datos reservados en el cuerpo de un documento
+OK  Resumen extractivo local con límite
+OK  Cancelación de lectura de PDF
+OK  Código legible como texto sin ejecución por el sistema
+OK  Se rechazan secretos obvios
+OK  Parámetros SQL enlazados
+OK  Edición persistente
+OK  Consulta de hora sin inferencia
+OK  Una nota nunca ejecuta texto incrustado
+OK  Recordatorio local
+OK  Operaciones peligrosas marcadas
+OK  Permiso de energía denegado antes de cualquier solicitud
+OK  Cancelación real en solicitud de cambio de nombre
+OK  Texto leído sin ejecución ni historial
+OK  Memoria explícita a largo plazo
+OK  Exportación JSON legible
+OK  Configuración tras reiniciar
+OK  Recordatorios tras reiniciar
+OK  Retención cero sin historial
+OK  Borrado integral
+OK  Recuperación de SQLite con copia
+118/118 correctas.

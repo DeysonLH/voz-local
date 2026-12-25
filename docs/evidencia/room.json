@@ -1,0 +1,844 @@
+{
+ "Results": [
+  {
+   "group": "canal-01",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-02",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-03",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-05",
+   "hits": 18,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-06",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-07",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-08",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-09",
+   "hits": 18,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-11",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-12",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-13",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-14",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-15",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-16",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-17",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-18",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-19",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-20",
+   "hits": 18,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-21",
+   "hits": 19,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-22",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-23",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "canal-24",
+   "hits": 20,
+   "total": 20,
+   "seconds": 0
+  },
+  {
+   "group": "Sala medida · parejas",
+   "hits": 422,
+   "total": 440,
+   "seconds": 0
+  }
+ ],
+ "details": [
+  {
+   "channel": "canal-01",
+   "index": 13,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5556,
+      "Peak": 0.11864838,
+      "CenterHz": 399.4587,
+      "Treble": 0.04480847,
+      "Crest": 2.8086653,
+      "Tail": 0.14395954,
+      "Flatness": 0.20669585,
+      "Snr": 49.340424
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 12464,
+      "Peak": 0.16110568,
+      "CenterHz": 1033.9016,
+      "Treble": 0.074675836,
+      "Crest": 3.587359,
+      "Tail": 0.18702406,
+      "Flatness": 0.08350246,
+      "Snr": 51.686577
+     },
+     "Count": 0,
+     "Accepted": false
+    }
+   ]
+  },
+  {
+   "channel": "canal-02",
+   "index": 8,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5582,
+      "Peak": 0.36220556,
+      "CenterHz": 917.50073,
+      "Treble": 0.060163226,
+      "Crest": 5.075942,
+      "Tail": 0.22251397,
+      "Flatness": 0.069829665,
+      "Snr": 59.1379
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 11823,
+      "Peak": 0.4095772,
+      "CenterHz": 783.8072,
+      "Treble": 0.02811313,
+      "Crest": 4.2466826,
+      "Tail": 0.21315339,
+      "Flatness": 0.044140913,
+      "Snr": 60.205517
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-03",
+   "index": 0,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5555,
+      "Peak": 0.42247933,
+      "CenterHz": 2064.4285,
+      "Treble": 0.48370668,
+      "Crest": 7.7809653,
+      "Tail": 0.10742753,
+      "Flatness": 0.26531294,
+      "Snr": 59.54242
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 18879,
+      "Peak": 0.4652191,
+      "CenterHz": 2954.685,
+      "Treble": 0.58792,
+      "Crest": 10.699197,
+      "Tail": 0.08418216,
+      "Flatness": 0.41416287,
+      "Snr": 58.100033
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-05",
+   "index": 14,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 199,
+      "Peak": 0.049279593,
+      "CenterHz": 3888.7754,
+      "Treble": 0.738353,
+      "Crest": 2.6361465,
+      "Tail": 0.82409984,
+      "Flatness": 0.54021657,
+      "Snr": 41.81214
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 5573,
+      "Peak": 0.54362595,
+      "CenterHz": 1781.4867,
+      "Treble": 0.10112881,
+      "Crest": 5.116287,
+      "Tail": 0.084039174,
+      "Flatness": 0.12757935,
+      "Snr": 62.664803
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 17464,
+      "Peak": 0.5563077,
+      "CenterHz": 3591.6333,
+      "Treble": 0.6340756,
+      "Crest": 5.480942,
+      "Tail": 0.05715315,
+      "Flatness": 0.35158595,
+      "Snr": 62.8651
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-05",
+   "index": 19,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5628,
+      "Peak": 0.32142937,
+      "CenterHz": 1765.8741,
+      "Treble": 0.2672655,
+      "Crest": 3.5338628,
+      "Tail": 0.21804996,
+      "Flatness": 0.17568433,
+      "Snr": 58.10051
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 12301,
+      "Peak": 0.2798645,
+      "CenterHz": 2143.0085,
+      "Treble": 0.40813166,
+      "Crest": 4.769162,
+      "Tail": 0.36229646,
+      "Flatness": 0.21686204,
+      "Snr": 56.897755
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-06",
+   "index": 7,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5554,
+      "Peak": 0.44027534,
+      "CenterHz": 5855.716,
+      "Treble": 0.96556777,
+      "Crest": 8.421774,
+      "Tail": 0.067337155,
+      "Flatness": 0.24309321,
+      "Snr": 60.62607
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 18764,
+      "Peak": 0.507604,
+      "CenterHz": 3047.4854,
+      "Treble": 0.5553561,
+      "Crest": 7.2965155,
+      "Tail": 0.076301426,
+      "Flatness": 0.34504995,
+      "Snr": 61.24042
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-07",
+   "index": 7,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5634,
+      "Peak": 0.5593287,
+      "CenterHz": 1617.8099,
+      "Treble": 0.12626095,
+      "Crest": 4.967301,
+      "Tail": 0.080188885,
+      "Flatness": 0.09908393,
+      "Snr": 62.912144
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 9716,
+      "Peak": 0.641556,
+      "CenterHz": 2781.1028,
+      "Treble": 0.64253825,
+      "Crest": 8.956404,
+      "Tail": 0.085879765,
+      "Flatness": 0.28963915,
+      "Snr": 64.10349
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-09",
+   "index": 5,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5561,
+      "Peak": 0.1352501,
+      "CenterHz": 1467.7485,
+      "Treble": 0.1858187,
+      "Crest": 5.7303405,
+      "Tail": 0.09596569,
+      "Flatness": 0.12040457,
+      "Snr": 36.838165
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 8739,
+      "Peak": 0.1339516,
+      "CenterHz": 890.9622,
+      "Treble": 0.102073,
+      "Crest": 4.9303765,
+      "Tail": 0.14832754,
+      "Flatness": 0.08883606,
+      "Snr": 34.420094
+     },
+     "Count": 0,
+     "Accepted": false
+    }
+   ]
+  },
+  {
+   "channel": "canal-09",
+   "index": 12,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 388,
+      "Peak": 0.03621799,
+      "CenterHz": 3922.5945,
+      "Treble": 0.7736691,
+      "Crest": 2.8872662,
+      "Tail": 1.3453435,
+      "Flatness": 0.5995356,
+      "Snr": 39.137287
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 5612,
+      "Peak": 0.5007367,
+      "CenterHz": 1123.7489,
+      "Treble": 0.098843545,
+      "Crest": 3.8298433,
+      "Tail": 0.08532913,
+      "Flatness": 0.051926654,
+      "Snr": 61.95099
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 16034,
+      "Peak": 0.38346142,
+      "CenterHz": 1334.9719,
+      "Treble": 0.1687901,
+      "Crest": 5.6462073,
+      "Tail": 0.119147554,
+      "Flatness": 0.13445427,
+      "Snr": 59.633236
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-11",
+   "index": 15,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 93,
+      "Peak": 0.04367449,
+      "CenterHz": 3807.5352,
+      "Treble": 0.7269317,
+      "Crest": 3.2756863,
+      "Tail": 0.7112996,
+      "Flatness": 0.56322384,
+      "Snr": 40.76336
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 5609,
+      "Peak": 0.5471754,
+      "CenterHz": 1827.3765,
+      "Treble": 0.43944934,
+      "Crest": 5.2699428,
+      "Tail": 0.23605387,
+      "Flatness": 0.14966007,
+      "Snr": 62.721333
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 15768,
+      "Peak": 0.56859756,
+      "CenterHz": 1608.398,
+      "Treble": 0.20145284,
+      "Crest": 5.4215293,
+      "Tail": 0.27276385,
+      "Flatness": 0.14736277,
+      "Snr": 63.0549
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-14",
+   "index": 13,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5600,
+      "Peak": 0.10627721,
+      "CenterHz": 4512.3203,
+      "Treble": 0.85969555,
+      "Crest": 10.137876,
+      "Tail": 0.009064278,
+      "Flatness": 0.51726794,
+      "Snr": 52.570004
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 9859,
+      "Peak": 0.10711917,
+      "CenterHz": 5877.6797,
+      "Treble": 0.9953246,
+      "Crest": 16.653109,
+      "Tail": 0.0058862735,
+      "Flatness": 0.27584508,
+      "Snr": 52.568794
+     },
+     "Count": 0,
+     "Accepted": false
+    }
+   ]
+  },
+  {
+   "channel": "canal-15",
+   "index": 4,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 13,
+      "Peak": 0.036179934,
+      "CenterHz": 3921.7847,
+      "Treble": 0.78120714,
+      "Crest": 3.0270689,
+      "Tail": 1.3086836,
+      "Flatness": 0.54473585,
+      "Snr": 39.128155
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 5573,
+      "Peak": 0.3554703,
+      "CenterHz": 1232.6796,
+      "Treble": 0.14791484,
+      "Crest": 5.514832,
+      "Tail": 0.10363825,
+      "Flatness": 0.16242902,
+      "Snr": 58.97487
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 12878,
+      "Peak": 0.40116006,
+      "CenterHz": 1007.2501,
+      "Treble": 0.084420584,
+      "Crest": 4.403511,
+      "Tail": 0.1142729,
+      "Flatness": 0.11057317,
+      "Snr": 60.025154
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-16",
+   "index": 12,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 229,
+      "Peak": 0.044504467,
+      "CenterHz": 3925.9355,
+      "Treble": 0.7609951,
+      "Crest": 2.965748,
+      "Tail": 0.8143593,
+      "Flatness": 0.5978225,
+      "Snr": 40.926872
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 5588,
+      "Peak": 0.46224946,
+      "CenterHz": 903.42126,
+      "Treble": 0.09208991,
+      "Crest": 5.3902087,
+      "Tail": 0.058439545,
+      "Flatness": 0.12012351,
+      "Snr": 61.25633
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 18376,
+      "Peak": 0.47608757,
+      "CenterHz": 1465.768,
+      "Treble": 0.17471902,
+      "Crest": 6.000138,
+      "Tail": 0.051431414,
+      "Flatness": 0.17430715,
+      "Snr": 61.512535
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-18",
+   "index": 4,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5572,
+      "Peak": 0.10493241,
+      "CenterHz": 1552.3899,
+      "Treble": 0.23824239,
+      "Crest": 6.455068,
+      "Tail": 0.13729544,
+      "Flatness": 0.1927126,
+      "Snr": 41.178802
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 10258,
+      "Peak": 0.09006845,
+      "CenterHz": 1238.9365,
+      "Treble": 0.17792328,
+      "Crest": 5.4226375,
+      "Tail": 0.083796844,
+      "Flatness": 0.13740101,
+      "Snr": 38.657326
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-19",
+   "index": 17,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5598,
+      "Peak": 0.117751576,
+      "CenterHz": 514.06824,
+      "Treble": 0.011378044,
+      "Crest": 4.75921,
+      "Tail": 0.13435145,
+      "Flatness": 0.015131057,
+      "Snr": 41.525223
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 15251,
+      "Peak": 0.10825625,
+      "CenterHz": 933.74774,
+      "Treble": 0.14475912,
+      "Crest": 5.38959,
+      "Tail": 0.14397323,
+      "Flatness": 0.106005095,
+      "Snr": 39.052048
+     },
+     "Count": 1,
+     "Accepted": true
+    }
+   ]
+  },
+  {
+   "channel": "canal-20",
+   "index": 4,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5611,
+      "Peak": 0.4278364,
+      "CenterHz": 579.4385,
+      "Treble": 0.005378378,
+      "Crest": 3.448872,
+      "Tail": 0.10997771,
+      "Flatness": 0.008489046,
+      "Snr": 46.896774
+     },
+     "Count": 0,
+     "Accepted": false
+    },
+    {
+     "Impulse": {
+      "Sample": 18324,
+      "Peak": 0.42921644,
+      "CenterHz": 509.0763,
+      "Treble": 0.006961121,
+      "Crest": 3.7115848,
+      "Tail": 0.15023138,
+      "Flatness": 0.0121684335,
+      "Snr": 41.968647
+     },
+     "Count": 0,
+     "Accepted": false
+    }
+   ]
+  },
+  {
+   "channel": "canal-20",
+   "index": 12,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5570,
+      "Peak": 0.4704615,
+      "CenterHz": 903.8543,
+      "Treble": 0.036675043,
+      "Crest": 5.197091,
+      "Tail": 0.12570086,
+      "Flatness": 0.051665097,
+      "Snr": 61.202065
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 9338,
+      "Peak": 0.4922893,
+      "CenterHz": 800.16425,
+      "Treble": 0.009395812,
+      "Crest": 4.814967,
+      "Tail": 0.1297395,
+      "Flatness": 0.015247491,
+      "Snr": 61.59599
+     },
+     "Count": 0,
+     "Accepted": false
+    }
+   ]
+  },
+  {
+   "channel": "canal-21",
+   "index": 1,
+   "events": 0,
+   "impulses": [
+    {
+     "Impulse": {
+      "Sample": 5549,
+      "Peak": 0.48171753,
+      "CenterHz": 1777.739,
+      "Treble": 0.1320491,
+      "Crest": 4.7641807,
+      "Tail": 0.13906533,
+      "Flatness": 0.14332086,
+      "Snr": 61.51104
+     },
+     "Count": 1,
+     "Accepted": true
+    },
+    {
+     "Impulse": {
+      "Sample": 13697,
+      "Peak": 0.40918958,
+      "CenterHz": 2236.8535,
+      "Treble": 0.31627327,
+      "Crest": 7.572208,
+      "Tail": 0.13611838,
+      "Flatness": 0.21517994,
+      "Snr": 59.990074
+     },
+     "Count": 0,
+     "Accepted": false
+    }
+   ]
+  }
+ ]
+}

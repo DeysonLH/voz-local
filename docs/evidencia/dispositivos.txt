@@ -1,0 +1,4 @@
+Entradas activas 1. Salidas 1.
+Flujo WASAPI 0 · True
+Flujo WASAPI 1 · True
+Cierre real 4/4 · 16 niveles no nulos. Nivel final 0. Duración con apertura 761 ms.

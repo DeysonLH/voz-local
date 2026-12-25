@@ -1,0 +1,10 @@
+**/obj/
+**/bin/
+**/.vs/
+out/
+dist/
+Entrega/
+*.user
+*.sqlite*
+*.partial
+__pycache__/

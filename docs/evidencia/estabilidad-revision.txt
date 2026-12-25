@@ -1,0 +1,3 @@
+2026-12-23T11:46:35.7986473-05:00 Inicio de 60 minutos · 6472
+2026-12-23T12:46:35.9650233-05:00 Fin · 3600.1689196 s · Captura activa True
+2026-12-23T12:46:36.1505852-05:00 Fin correcto · entrada abierta False · procesos 0

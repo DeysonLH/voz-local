@@ -1,0 +1,219 @@
+[
+ {
+  "topic": "Captura de prueba en espera",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 0
+ },
+ {
+  "topic": "Saludo precalculado",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 234
+ },
+ {
+  "topic": "Integridad qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15250
+ },
+ {
+  "topic": "Integridad ggml-base-q5_1.bin",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15250
+ },
+ {
+  "topic": "Integridad model_quantized.onnx",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15251
+ },
+ {
+  "topic": "Integridad em_alex.bin",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15251
+ },
+ {
+  "topic": "Integridad em_santa.bin",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15251
+ },
+ {
+  "topic": "Integridad tokenizer.json",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15251
+ },
+ {
+  "topic": "Integridad es_ES-davefx-medium.onnx",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15251
+ },
+ {
+  "topic": "Integridad es_ES-davefx-medium.onnx.json",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 15251
+ },
+ {
+  "topic": "Verificación de modelos",
+  "ok": true,
+  "info": "SHA-256",
+  "ms": 15017,
+  "elapsed": 15252
+ },
+ {
+  "topic": "Síntesis Dave",
+  "ok": true,
+  "info": "1.579 s de PCM a 22050 Hz",
+  "ms": 9058,
+  "elapsed": 24312
+ },
+ {
+  "topic": "Doble palmada a evento de activación",
+  "ok": true,
+  "info": "Entrada temporizada de 20 ms",
+  "ms": 357,
+  "elapsed": 26054
+ },
+ {
+  "topic": "Bloqueo durante el saludo",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 26946
+ },
+ {
+  "topic": "Sin reactivación durante la reproducción",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 29033
+ },
+ {
+  "topic": "VAD y reconocimiento de orden de hora",
+  "ok": true,
+  "info": "Díme la hora, por favor.",
+  "ms": 2055,
+  "elapsed": 31088
+ },
+ {
+  "topic": "Respuesta de hora",
+  "ok": true,
+  "info": "Son las 11:21.",
+  "ms": null,
+  "elapsed": 44337
+ },
+ {
+  "topic": "Secuencia de estados",
+  "ok": true,
+  "info": "SinMicrofono → Espera → Activando → Hablando → Escuchando → Procesando → Procesando → Ejecutando → Procesando → Hablando → Espera",
+  "ms": null,
+  "elapsed": 44357
+ },
+ {
+  "topic": "PCM real y retorno a cero",
+  "ok": true,
+  "info": "259 lecturas del reloj de audio",
+  "ms": null,
+  "elapsed": 44362
+ },
+ {
+  "topic": "Privacidad",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 44504
+ },
+ {
+  "topic": "Consulta directa sin motores",
+  "ok": true,
+  "info": "Quedan 1.0 GiB de 7.4 GiB de memoria.",
+  "ms": 44,
+  "elapsed": 44577
+ },
+ {
+  "topic": "Permiso denegado",
+  "ok": true,
+  "info": "Para continuar habilita «abrir aplicaciones» en Ajustes · Permisos.",
+  "ms": null,
+  "elapsed": 44593
+ },
+ {
+  "topic": "Modelo Qwen en fragmentos",
+  "ok": true,
+  "info": "The book is on the table.",
+  "ms": 13400,
+  "elapsed": 57994
+ },
+ {
+  "topic": "Cancelar una inferencia",
+  "ok": true,
+  "info": "Acción detenida.",
+  "ms": 234,
+  "elapsed": 58479
+ },
+ {
+  "topic": "Síntesis Profesional",
+  "ok": true,
+  "info": "0.950 s de PCM a 24000 Hz",
+  "ms": 4430,
+  "elapsed": 62910
+ },
+ {
+  "topic": "Descarga por inactividad",
+  "ok": true,
+  "info": "Espera configurada de cinco segundos",
+  "ms": 5754,
+  "elapsed": 68665
+ },
+ {
+  "topic": "Un archivo opcional suelto no sustituye el grupo",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 68669
+ },
+ {
+  "topic": "Reparación desde copias locales",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 69588
+ },
+ {
+  "topic": "Sin procesos huérfanos",
+  "ok": true,
+  "info": "5 procesos distintos.",
+  "ms": null,
+  "elapsed": 70014
+ },
+ {
+  "topic": "Memoria del ensayo",
+  "ok": true,
+  "info": "1301 MiB de conjunto residente agregado. Muestreo cada 50 ms.",
+  "ms": null,
+  "elapsed": 70014
+ },
+ {
+  "topic": "Persistencia del cierre del micrófono",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 70017
+ }
+]

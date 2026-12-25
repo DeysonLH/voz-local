@@ -1,0 +1,242 @@
+[
+ {
+  "model": "tiny",
+  "voice": "Profesional",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches deison en qué trabajaremos hoy.",
+  "exact": true,
+  "latency": 3.881,
+  "peakMiB": 133.82
+ },
+ {
+  "model": "tiny",
+  "voice": "Profesional",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "abre la calculadora",
+  "exact": true,
+  "latency": 1.465,
+  "peakMiB": 135.0
+ },
+ {
+  "model": "tiny",
+  "voice": "Santa",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches deison en qué trabajaremos hoy.",
+  "exact": true,
+  "latency": 1.017,
+  "peakMiB": 140.55
+ },
+ {
+  "model": "tiny",
+  "voice": "Santa",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "abrela calculadora",
+  "exact": false,
+  "latency": 0.593,
+  "peakMiB": 140.55
+ },
+ {
+  "model": "tiny",
+  "voice": "Ald",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, de son en que trabajaré en muoso y...",
+  "exact": false,
+  "latency": 0.86,
+  "peakMiB": 146.89
+ },
+ {
+  "model": "tiny",
+  "voice": "Ald",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "able la tucuna dola",
+  "exact": false,
+  "latency": 0.639,
+  "peakMiB": 146.89
+ },
+ {
+  "model": "tiny",
+  "voice": "Dave",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, de Santen, ¿qué trabajaremos hoy?",
+  "exact": false,
+  "latency": 0.633,
+  "peakMiB": 146.89
+ },
+ {
+  "model": "tiny",
+  "voice": "Dave",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "abre la calculadora",
+  "exact": true,
+  "latency": 1.245,
+  "peakMiB": 146.89
+ },
+ {
+  "model": "base",
+  "voice": "Profesional",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, Deison, en qué trabajaremos hoy?",
+  "exact": true,
+  "latency": 3.268,
+  "peakMiB": 176.46
+ },
+ {
+  "model": "base",
+  "voice": "Profesional",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre la calculadoras.",
+  "exact": false,
+  "latency": 0.966,
+  "peakMiB": 177.16
+ },
+ {
+  "model": "base",
+  "voice": "Santa",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, Deison, en qué trabajaremos hoy?",
+  "exact": true,
+  "latency": 1.459,
+  "peakMiB": 184.17
+ },
+ {
+  "model": "base",
+  "voice": "Santa",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre la calculadora.",
+  "exact": true,
+  "latency": 1.856,
+  "peakMiB": 184.17
+ },
+ {
+  "model": "base",
+  "voice": "Ald",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, des son y en qué trabajaremos hoy.",
+  "exact": false,
+  "latency": 1.648,
+  "peakMiB": 190.16
+ },
+ {
+  "model": "base",
+  "voice": "Ald",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abrelate el calculador.",
+  "exact": false,
+  "latency": 1.536,
+  "peakMiB": 190.16
+ },
+ {
+  "model": "base",
+  "voice": "Dave",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches de Son, ¿en qué trabajaremos hoy?",
+  "exact": false,
+  "latency": 0.995,
+  "peakMiB": 190.16
+ },
+ {
+  "model": "base",
+  "voice": "Dave",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre la calculadora zona.",
+  "exact": false,
+  "latency": 0.963,
+  "peakMiB": 190.16
+ },
+ {
+  "model": "small",
+  "voice": "Profesional",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, Dyson, en qué trabajaremos hoy.",
+  "exact": false,
+  "latency": 9.463,
+  "peakMiB": 362.41
+ },
+ {
+  "model": "small",
+  "voice": "Profesional",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre la calculadoras.",
+  "exact": false,
+  "latency": 3.486,
+  "peakMiB": 362.41
+ },
+ {
+  "model": "small",
+  "voice": "Santa",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, Dason, en qué trabajaremos hoy.",
+  "exact": false,
+  "latency": 4.187,
+  "peakMiB": 370.42
+ },
+ {
+  "model": "small",
+  "voice": "Santa",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre la calculadora.",
+  "exact": true,
+  "latency": 3.846,
+  "peakMiB": 370.42
+ },
+ {
+  "model": "small",
+  "voice": "Ald",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, de son bien que trabajaremos hoy.",
+  "exact": false,
+  "latency": 4.839,
+  "peakMiB": 374.76
+ },
+ {
+  "model": "small",
+  "voice": "Ald",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre el acto alcunadora",
+  "exact": false,
+  "latency": 3.449,
+  "peakMiB": 374.76
+ },
+ {
+  "model": "small",
+  "voice": "Dave",
+  "index": 0,
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "actual": "Buenas noches, Desson. Ven que trabajaremos hoy.",
+  "exact": false,
+  "latency": 3.137,
+  "peakMiB": 374.76
+ },
+ {
+  "model": "small",
+  "voice": "Dave",
+  "index": 1,
+  "expected": "Abre la calculadora.",
+  "actual": "Abre la calculadora.",
+  "exact": true,
+  "latency": 2.919,
+  "peakMiB": 374.76
+ }
+]

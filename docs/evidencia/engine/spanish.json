@@ -1,0 +1,1122 @@
+[
+ {
+  "voice": "Profesional",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches, Deyson, en qué trabajaremos hoy?",
+  "latency": 0.82,
+  "peak": 183.7,
+  "cue": true,
+  "snr": 0,
+  "index": 0
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre la calculadora.",
+  "heard": "Abre la calculadoras.",
+  "latency": 0.483,
+  "peak": 187.33,
+  "cue": true,
+  "snr": 0,
+  "index": 1
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Avere Google Chrome.",
+  "latency": 0.417,
+  "peak": 189.16,
+  "cue": true,
+  "snr": 0,
+  "index": 2
+ },
+ {
+  "voice": "Profesional",
+  "expected": "¿Qué hora es?",
+  "heard": "K-O-Rice.",
+  "latency": 0.387,
+  "peak": 191.42,
+  "cue": true,
+  "snr": 0,
+  "index": 3
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "Busca el archivo académico. Busca el archivo académico.",
+  "latency": 0.546,
+  "peak": 193.72,
+  "cue": true,
+  "snr": 0,
+  "index": 4
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Baja el volumen al 30%.",
+  "latency": 0.41,
+  "peak": 197.12,
+  "cue": true,
+  "snr": 0,
+  "index": 5
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre Visual Studio Code.",
+  "latency": 0.364,
+  "peak": 197.55,
+  "cue": true,
+  "snr": 0,
+  "index": 6
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Muéstrame los archivos de descargas.",
+  "latency": 0.413,
+  "peak": 197.55,
+  "cue": true,
+  "snr": 0,
+  "index": 7
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "Crea una carpeta llamada \"ProjectoVision\".",
+  "latency": 0.413,
+  "peak": 197.55,
+  "cue": true,
+  "snr": 0,
+  "index": 8
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.456,
+  "peak": 197.55,
+  "cue": true,
+  "snr": 0,
+  "index": 9
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunes a las nueve y media.",
+  "latency": 0.406,
+  "peak": 197.55,
+  "cue": true,
+  "snr": 0,
+  "index": 10
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.381,
+  "peak": 200.0,
+  "cue": true,
+  "snr": 0,
+  "index": 11
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Detente.",
+  "heard": "Detente.",
+  "latency": 0.337,
+  "peak": 200.0,
+  "cue": true,
+  "snr": 0,
+  "index": 12
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Cancela.",
+  "heard": "Cancelo.",
+  "latency": 0.348,
+  "peak": 200.0,
+  "cue": true,
+  "snr": 0,
+  "index": 13
+ },
+ {
+  "voice": "Dave",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches de Son, ¿te en qué trabajaremos hoy?",
+  "latency": 0.387,
+  "peak": 205.41,
+  "cue": true,
+  "snr": 0,
+  "index": 0
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre la calculadora.",
+  "heard": "Abre la calculadora.",
+  "latency": 0.337,
+  "peak": 209.03,
+  "cue": true,
+  "snr": 0,
+  "index": 1
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Google Chrome.",
+  "latency": 0.337,
+  "peak": 209.03,
+  "cue": true,
+  "snr": 0,
+  "index": 2
+ },
+ {
+  "voice": "Dave",
+  "expected": "¿Qué hora es?",
+  "heard": "¿Qué ures?",
+  "latency": 0.334,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 3
+ },
+ {
+  "voice": "Dave",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "Busca el archivo académico.",
+  "latency": 0.349,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 4
+ },
+ {
+  "voice": "Dave",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Baza el volumen al 30%",
+  "latency": 0.348,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 5
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre Visual Studio Code.",
+  "latency": 0.567,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 6
+ },
+ {
+  "voice": "Dave",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Mústame los activos de descargas.",
+  "latency": 0.384,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 7
+ },
+ {
+  "voice": "Dave",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "Creamos una carpeta de mala proyecto vision.",
+  "latency": 0.361,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 8
+ },
+ {
+  "voice": "Dave",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.363,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 9
+ },
+ {
+  "voice": "Dave",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunesaras 9 y media.",
+  "latency": 0.378,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 10
+ },
+ {
+  "voice": "Dave",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.362,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 11
+ },
+ {
+  "voice": "Dave",
+  "expected": "Detente.",
+  "heard": "Ethente.",
+  "latency": 0.352,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 12
+ },
+ {
+  "voice": "Dave",
+  "expected": "Cancela.",
+  "heard": "Cancella.",
+  "latency": 0.358,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 0,
+  "index": 13
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches, Deyson, ¿en qué trabajaremos hoy?",
+  "latency": 0.387,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 17,
+  "index": 0
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre la calculadora.",
+  "heard": "Abre la calculadora.",
+  "latency": 0.332,
+  "peak": 210.91,
+  "cue": true,
+  "snr": 17,
+  "index": 1
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Google Chrome.",
+  "latency": 0.344,
+  "peak": 212.64,
+  "cue": true,
+  "snr": 17,
+  "index": 2
+ },
+ {
+  "voice": "Profesional",
+  "expected": "¿Qué hora es?",
+  "heard": "K-O-R-E-S.",
+  "latency": 0.36,
+  "peak": 213.01,
+  "cue": true,
+  "snr": 17,
+  "index": 3
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "Busca el archivo a Cádemigo.",
+  "latency": 0.366,
+  "peak": 213.01,
+  "cue": true,
+  "snr": 17,
+  "index": 4
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Baja el volumen al 30%",
+  "latency": 0.354,
+  "peak": 214.25,
+  "cue": true,
+  "snr": 17,
+  "index": 5
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre Visual Studio Code.",
+  "latency": 0.343,
+  "peak": 215.67,
+  "cue": true,
+  "snr": 17,
+  "index": 6
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Muéstrame los archivos de descargas.",
+  "latency": 0.393,
+  "peak": 217.75,
+  "cue": true,
+  "snr": 17,
+  "index": 7
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "Crea una carpeta llamada \"ProjectoVision\".",
+  "latency": 0.539,
+  "peak": 221.02,
+  "cue": true,
+  "snr": 17,
+  "index": 8
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.378,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 9
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunes a las nueve y media.",
+  "latency": 0.384,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 10
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.36,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 11
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Detente.",
+  "heard": "Dejante.",
+  "latency": 0.33,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 12
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Cancela.",
+  "heard": "Cancelo.",
+  "latency": 0.324,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 13
+ },
+ {
+  "voice": "Dave",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches de Son, ¿en qué trabajaremos hoy?",
+  "latency": 0.362,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 0
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre la calculadora.",
+  "heard": "Abre la calculadora.",
+  "latency": 0.35,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 1
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Google Chrome.",
+  "latency": 0.367,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 2
+ },
+ {
+  "voice": "Dave",
+  "expected": "¿Qué hora es?",
+  "heard": "Quedas.",
+  "latency": 0.347,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 3
+ },
+ {
+  "voice": "Dave",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "Busca el archivo a Cardenivo.",
+  "latency": 0.369,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 4
+ },
+ {
+  "voice": "Dave",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Vás al volumen al 30%",
+  "latency": 0.364,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 5
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre Visual Studio Code.",
+  "latency": 0.335,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 6
+ },
+ {
+  "voice": "Dave",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Mústame los altivos de descargas.",
+  "latency": 0.368,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 7
+ },
+ {
+  "voice": "Dave",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "Crea una carpeta de mala proyecto de vision.",
+  "latency": 0.406,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 8
+ },
+ {
+  "voice": "Dave",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.387,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 9
+ },
+ {
+  "voice": "Dave",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunesaras 9 y media.",
+  "latency": 0.417,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 10
+ },
+ {
+  "voice": "Dave",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.385,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 11
+ },
+ {
+  "voice": "Dave",
+  "expected": "Detente.",
+  "heard": "De tempec.",
+  "latency": 0.343,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 12
+ },
+ {
+  "voice": "Dave",
+  "expected": "Cancela.",
+  "heard": "Cancella.",
+  "latency": 0.347,
+  "peak": 224.46,
+  "cue": true,
+  "snr": 17,
+  "index": 13
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches, Deison, en qué trabajaremos hoy?",
+  "latency": 0.711,
+  "peak": 173.1,
+  "cue": false,
+  "snr": 0,
+  "index": 0
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre la calculadora.",
+  "heard": "Abre la calculadora.",
+  "latency": 0.315,
+  "peak": 176.97,
+  "cue": false,
+  "snr": 0,
+  "index": 1
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Google Chrome",
+  "latency": 0.382,
+  "peak": 179.09,
+  "cue": false,
+  "snr": 0,
+  "index": 2
+ },
+ {
+  "voice": "Profesional",
+  "expected": "¿Qué hora es?",
+  "heard": "K-O-R-I-S",
+  "latency": 0.327,
+  "peak": 180.67,
+  "cue": false,
+  "snr": 0,
+  "index": 3
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "Busca el archivo académico.",
+  "latency": 0.369,
+  "peak": 182.82,
+  "cue": false,
+  "snr": 0,
+  "index": 4
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Baja el volumen al 30%",
+  "latency": 0.433,
+  "peak": 186.14,
+  "cue": false,
+  "snr": 0,
+  "index": 5
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre visual estudio code.",
+  "latency": 0.31,
+  "peak": 186.79,
+  "cue": false,
+  "snr": 0,
+  "index": 6
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Muéstrame los archivos de descargas.",
+  "latency": 0.402,
+  "peak": 186.79,
+  "cue": false,
+  "snr": 0,
+  "index": 7
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "Crea una carpeta llamada \"ProjectoVision\".",
+  "latency": 0.464,
+  "peak": 186.79,
+  "cue": false,
+  "snr": 0,
+  "index": 8
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.345,
+  "peak": 186.79,
+  "cue": false,
+  "snr": 0,
+  "index": 9
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunes a las nueve y media.",
+  "latency": 0.355,
+  "peak": 186.79,
+  "cue": false,
+  "snr": 0,
+  "index": 10
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.365,
+  "peak": 189.63,
+  "cue": false,
+  "snr": 0,
+  "index": 11
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Detente.",
+  "heard": "detente",
+  "latency": 0.282,
+  "peak": 189.63,
+  "cue": false,
+  "snr": 0,
+  "index": 12
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Cancela.",
+  "heard": "Cancelo",
+  "latency": 0.531,
+  "peak": 190.3,
+  "cue": false,
+  "snr": 0,
+  "index": 13
+ },
+ {
+  "voice": "Dave",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches de eso, te enqué trabajaremos hoy?",
+  "latency": 0.354,
+  "peak": 195.26,
+  "cue": false,
+  "snr": 0,
+  "index": 0
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre la calculadora.",
+  "heard": "Abre la calculadora.",
+  "latency": 0.303,
+  "peak": 198.5,
+  "cue": false,
+  "snr": 0,
+  "index": 1
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Google Chrome",
+  "latency": 0.291,
+  "peak": 200.46,
+  "cue": false,
+  "snr": 0,
+  "index": 2
+ },
+ {
+  "voice": "Dave",
+  "expected": "¿Qué hora es?",
+  "heard": "¿Qué ures?",
+  "latency": 0.335,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 3
+ },
+ {
+  "voice": "Dave",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "busca el archivo académico",
+  "latency": 0.304,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 4
+ },
+ {
+  "voice": "Dave",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Baza el volumen al 30%",
+  "latency": 0.307,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 5
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre visual de estudio co.",
+  "latency": 0.331,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 6
+ },
+ {
+  "voice": "Dave",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Mústame los activos de descargas.",
+  "latency": 0.32,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 7
+ },
+ {
+  "voice": "Dave",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "Creamos una carpeta de mala proyecto visión.",
+  "latency": 0.458,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 8
+ },
+ {
+  "voice": "Dave",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.357,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 9
+ },
+ {
+  "voice": "Dave",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunes alas 9 y media.",
+  "latency": 0.359,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 10
+ },
+ {
+  "voice": "Dave",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.319,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 11
+ },
+ {
+  "voice": "Dave",
+  "expected": "Detente.",
+  "heard": "etente",
+  "latency": 0.305,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 12
+ },
+ {
+  "voice": "Dave",
+  "expected": "Cancela.",
+  "heard": "Cancella",
+  "latency": 0.305,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 0,
+  "index": 13
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches, Deison, ¿en qué trabajaremos hoy?",
+  "latency": 0.336,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 0
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre la calculadora.",
+  "heard": "abres la calculadora",
+  "latency": 0.376,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 1
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Google Chrome",
+  "latency": 0.319,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 2
+ },
+ {
+  "voice": "Profesional",
+  "expected": "¿Qué hora es?",
+  "heard": "que odas",
+  "latency": 0.292,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 3
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "busca el archivo académico",
+  "latency": 0.315,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 4
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Baja el volumen al 30%",
+  "latency": 0.315,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 5
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "abre visual y estudio code.",
+  "latency": 0.323,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 6
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "muéstramen los archivos de descargas",
+  "latency": 0.322,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 7
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "crea una carpeta llamada \"ProjectoVision\"",
+  "latency": 0.341,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 8
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.456,
+  "peak": 200.61,
+  "cue": false,
+  "snr": 17,
+  "index": 9
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "Tengo una reunión en lunes a las nueve y media.",
+  "latency": 0.336,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 10
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.317,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 11
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Detente.",
+  "heard": "deante",
+  "latency": 0.286,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 12
+ },
+ {
+  "voice": "Profesional",
+  "expected": "Cancela.",
+  "heard": "Cancelo",
+  "latency": 0.303,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 13
+ },
+ {
+  "voice": "Dave",
+  "expected": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "heard": "Buenas noches de eso, en qué trabajaremos hoy?",
+  "latency": 0.333,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 0
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre la calculadora.",
+  "heard": "abre la calculadora",
+  "latency": 0.28,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 1
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Gúgol Cróm.",
+  "heard": "Abre Púbal Clón",
+  "latency": 0.29,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 2
+ },
+ {
+  "voice": "Dave",
+  "expected": "¿Qué hora es?",
+  "heard": "¿Qué ures?",
+  "latency": 0.283,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 3
+ },
+ {
+  "voice": "Dave",
+  "expected": "Busca el archivo Academi Go.",
+  "heard": "busca el archivo académico",
+  "latency": 0.294,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 4
+ },
+ {
+  "voice": "Dave",
+  "expected": "Baja el volumen al treinta por ciento.",
+  "heard": "Vasa el volumen al 30%",
+  "latency": 0.515,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 5
+ },
+ {
+  "voice": "Dave",
+  "expected": "Abre Víshual Estudio Cód.",
+  "heard": "Abre visual de estudio co.",
+  "latency": 0.488,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 6
+ },
+ {
+  "voice": "Dave",
+  "expected": "Muéstrame los archivos de descargas.",
+  "heard": "Mústame los activos de descargas.",
+  "latency": 0.375,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 7
+ },
+ {
+  "voice": "Dave",
+  "expected": "Crea una carpeta llamada Proyecto Visión.",
+  "heard": "crea una carpeta de mala proyecto visión",
+  "latency": 0.331,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 8
+ },
+ {
+  "voice": "Dave",
+  "expected": "Recuerda que prefiero trabajar por la mañana.",
+  "heard": "Recuerda que prefiero trabajar por la mañana.",
+  "latency": 0.321,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 9
+ },
+ {
+  "voice": "Dave",
+  "expected": "Tengo una reunión el lunes a las nueve y media.",
+  "heard": "tengo una reunión en lunesaras nueve y media",
+  "latency": 0.321,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 10
+ },
+ {
+  "voice": "Dave",
+  "expected": "Explícame cómo funciona la energía solar.",
+  "heard": "Explícame cómo funciona la energía solar.",
+  "latency": 0.317,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 11
+ },
+ {
+  "voice": "Dave",
+  "expected": "Detente.",
+  "heard": "Etente",
+  "latency": 0.297,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 12
+ },
+ {
+  "voice": "Dave",
+  "expected": "Cancela.",
+  "heard": "Cancella",
+  "latency": 0.339,
+  "peak": 203.27,
+  "cue": false,
+  "snr": 17,
+  "index": 13
+ }
+]

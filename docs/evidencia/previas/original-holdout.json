@@ -1,0 +1,134 @@
+[
+ {
+  "group": "A1+",
+  "hits": 48,
+  "total": 50,
+  "seconds": 0
+ },
+ {
+  "group": "A1-",
+  "hits": 43,
+  "total": 49,
+  "seconds": 0
+ },
+ {
+  "group": "A1",
+  "hits": 46,
+  "total": 48,
+  "seconds": 0
+ },
+ {
+  "group": "A2",
+  "hits": 46,
+  "total": 49,
+  "seconds": 0
+ },
+ {
+  "group": "A3",
+  "hits": 48,
+  "total": 50,
+  "seconds": 0
+ },
+ {
+  "group": "P1",
+  "hits": 46,
+  "total": 50,
+  "seconds": 0
+ },
+ {
+  "group": "P2",
+  "hits": 47,
+  "total": 49,
+  "seconds": 0
+ },
+ {
+  "group": "P3",
+  "hits": 44,
+  "total": 48,
+  "seconds": 0
+ },
+ {
+  "group": "acoustics",
+  "hits": 48,
+  "total": 50,
+  "seconds": 0
+ },
+ {
+  "group": "normal",
+  "hits": 48,
+  "total": 50,
+  "seconds": 0
+ },
+ {
+  "group": "Dos palmadas",
+  "hits": 464,
+  "total": 493,
+  "seconds": 0
+ },
+ {
+  "group": "Una · falsos",
+  "hits": 0,
+  "total": 70,
+  "seconds": 0
+ },
+ {
+  "group": "Tres a 270 ms · activaciones",
+  "hits": 0,
+  "total": 70,
+  "seconds": 0
+ },
+ {
+  "group": "aplausos · falsos",
+  "hits": 0,
+  "total": 15,
+  "seconds": 75
+ },
+ {
+  "group": "coughing · falsos",
+  "hits": 0,
+  "total": 19,
+  "seconds": 95
+ },
+ {
+  "group": "door_wood_knock · falsos",
+  "hits": 0,
+  "total": 23,
+  "seconds": 115
+ },
+ {
+  "group": "keyboard_typing · falsos",
+  "hits": 1,
+  "total": 19,
+  "seconds": 95
+ },
+ {
+  "group": "laughing · falsos",
+  "hits": 0,
+  "total": 14,
+  "seconds": 70
+ },
+ {
+  "group": "mesa · falsos",
+  "hits": 0,
+  "total": 32,
+  "seconds": 64
+ },
+ {
+  "group": "mouse_click · falsos",
+  "hits": 2,
+  "total": 24,
+  "seconds": 120
+ },
+ {
+  "group": "musica · falsos",
+  "hits": 0,
+  "total": 32,
+  "seconds": 320
+ },
+ {
+  "group": "sintesis · falsos",
+  "hits": 0,
+  "total": 14,
+  "seconds": 32.8201875
+ }
+]

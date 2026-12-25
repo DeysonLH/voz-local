@@ -1,0 +1,212 @@
+[
+ {
+  "name": "Inicio sin captura y sin motores",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 551
+ },
+ {
+  "name": "Capas vectoriales y reloj visible",
+  "ok": true,
+  "detail": "10",
+  "elapsedMs": 562
+ },
+ {
+  "name": "Atajo reservable y liberado en Windows",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 565
+ },
+ {
+  "name": "Atajo de parada reservable y liberado en Windows",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 592
+ },
+ {
+  "name": "Conflicto de atajos rechazado",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 594
+ },
+ {
+  "name": "Paso de bienvenida 1",
+  "ok": true,
+  "detail": "Bienvenido a J.A.R.V.I.S.",
+  "elapsedMs": 1099
+ },
+ {
+  "name": "Lite aplica voz, hilos y límite",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 1107
+ },
+ {
+  "name": "Paso de bienvenida 2",
+  "ok": true,
+  "detail": "Modelos locales",
+  "elapsedMs": 1596
+ },
+ {
+  "name": "Paso de bienvenida 3",
+  "ok": true,
+  "detail": "Voz y pronunciación",
+  "elapsedMs": 2487
+ },
+ {
+  "name": "Elección de voz sin encender el micrófono",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2494
+ },
+ {
+  "name": "Paso de bienvenida 4",
+  "ok": true,
+  "detail": "Escucha y palmadas",
+  "elapsedMs": 2882
+ },
+ {
+  "name": "Sensibilidad personalizable",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 2885
+ },
+ {
+  "name": "Paso de bienvenida 5",
+  "ok": true,
+  "detail": "A tu manera",
+  "elapsedMs": 3032
+ },
+ {
+  "name": "Paso de bienvenida 6",
+  "ok": true,
+  "detail": "Carpetas autorizadas",
+  "elapsedMs": 3217
+ },
+ {
+  "name": "Paso de bienvenida 7",
+  "ok": true,
+  "detail": "Una primera conversación",
+  "elapsedMs": 3361
+ },
+ {
+  "name": "Consulta real de hora en bienvenida",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3873
+ },
+ {
+  "name": "El formulario bloquea el atajo reservado",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3876
+ },
+ {
+  "name": "Navegación atrás",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3881
+ },
+ {
+  "name": "Fin de configuración",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 3928
+ },
+ {
+  "name": "Preferencias leídas desde SQLite",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 4079
+ },
+ {
+  "name": "Guardar ejemplo Programación",
+  "ok": true,
+  "detail": "Rutina preparada. Pulsa Guardar cambios para aplicarla.",
+  "elapsedMs": 4639
+ },
+ {
+  "name": "Guardar ejemplo Estudio",
+  "ok": true,
+  "detail": "Rutina preparada. Pulsa Guardar cambios para aplicarla.",
+  "elapsedMs": 4692
+ },
+ {
+  "name": "Guardar ejemplo Buenos días",
+  "ok": true,
+  "detail": "Rutina preparada. Pulsa Guardar cambios para aplicarla.",
+  "elapsedMs": 4723
+ },
+ {
+  "name": "Editar rutina y expandir en dos pasos",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 4771
+ },
+ {
+  "name": "Rutinas persistentes",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 6558
+ },
+ {
+  "name": "Rutina ejecutada desde el campo de texto",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 6965
+ },
+ {
+  "name": "Modo compacto",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 7171
+ },
+ {
+  "name": "Sin temporizador al reducir animaciones en espera",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 7435
+ },
+ {
+  "name": "Escala del HUD durante sonido y saludo reales",
+  "ok": true,
+  "detail": "60 de 98 lecturas con expansión, escala máxima 1.002293",
+  "elapsedMs": 11077
+ },
+ {
+  "name": "Saludo servido sin motor",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 11082
+ },
+ {
+  "name": "Reloj de HUD cerrado en segundo plano",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 11219
+ },
+ {
+  "name": "Muestra vocal completa desde el banco",
+  "ok": true,
+  "detail": "",
+  "elapsedMs": 14635
+ },
+ {
+  "name": "Texto visible antes del fin de la respuesta",
+  "ok": false,
+  "detail": "68 caracteres tras 12903 ms",
+  "elapsedMs": 27852
+ },
+ {
+  "name": "Respuesta del despachador WPF con Qwen activo",
+  "ok": false,
+  "detail": "253 lecturas, intervalo máximo 165 ms",
+  "elapsedMs": 27929
+ },
+ {
+  "name": "Parada desde el botón durante inferencia",
+  "ok": false,
+  "detail": "73 ms incluida espera de 60 ms",
+  "elapsedMs": 27931
+ }
+]

@@ -1,0 +1,866 @@
+[
+ {
+  "voice": 0,
+  "phrase": "Buenos días, Déison.",
+  "name": "0-0.wav",
+  "sha256": "c9841e0872465092b90a64fa245da6972dac581b047d57e77b1b7c093acde658"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenos días, Déi.",
+  "name": "0-1.wav",
+  "sha256": "f3b0b6732bbd1696b08a8c451ced2a351f8f49b62d2d689ebc5b4efeacca5e77"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenos días, señor.",
+  "name": "0-2.wav",
+  "sha256": "cb33ab1e9cb6fbbed802f64e830cb60a00595d79d2d6d215f1e8e1b402cea1ee"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenos días, te escucho.",
+  "name": "0-3.wav",
+  "sha256": "ab188be602056fc24356eede6b6b0c3c748127f0c88090ebf8e5164b1fb7de81"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas tardes, Déison.",
+  "name": "0-4.wav",
+  "sha256": "a31f7ff9689140180de74e136f1480f49249304bb561842c01bb0f9d46b7cfcc"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas tardes, Déi.",
+  "name": "0-5.wav",
+  "sha256": "59a2837d0aeb8c2c6501cadbede04795870c00264ead119aa3d8c34de7f73c8a"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas tardes, señor.",
+  "name": "0-6.wav",
+  "sha256": "344ca45dfec4cdf8c039091a830f0f6f3beea9be803242707ffe6842bc6ca390"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas tardes, te escucho.",
+  "name": "0-7.wav",
+  "sha256": "b57954adeb5a5002db2818fe10bf01667280f8f6f613511d8e3a185c8193b3df"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas noches, Déison.",
+  "name": "0-8.wav",
+  "sha256": "79b7e976d0bbb13b4f3a52aaddddba2c712b1e6468ce715e8256d7201e5a3775"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas noches, Déi.",
+  "name": "0-9.wav",
+  "sha256": "83e156c1c458dc238522809e37e537a586c28b5f92b9938442c1a442e7406d40"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas noches, señor.",
+  "name": "0-10.wav",
+  "sha256": "5c4668e60459c5f80ab865a31f322fbfe1c37f686810ba8a2e41201d2a712962"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas noches, te escucho.",
+  "name": "0-11.wav",
+  "sha256": "32b9300547f0866be66fa42b905eefde06b457fee4f153b64e2a3d14e7aa8700"
+ },
+ {
+  "voice": 0,
+  "phrase": "Listo.",
+  "name": "0-12.wav",
+  "sha256": "8df529201225a2132959eac049a7a382d69a365441d56203f961231c84539d35"
+ },
+ {
+  "voice": 0,
+  "phrase": "Te escucho.",
+  "name": "0-13.wav",
+  "sha256": "b405dfc277a6a34408f9b0cf4214709666492befee9e488a21ff1efe7f443b35"
+ },
+ {
+  "voice": 0,
+  "phrase": "De acuerdo.",
+  "name": "0-14.wav",
+  "sha256": "7e8808f363135bef839b1418a17b59b23da146ffd8b1fdac408b9dc431a12d5b"
+ },
+ {
+  "voice": 0,
+  "phrase": "Todo preparado.",
+  "name": "0-15.wav",
+  "sha256": "c6ca084c2d8251cff1394a65fcd996bbb64799081355c5fb9b33aedad4574cfb"
+ },
+ {
+  "voice": 0,
+  "phrase": "No escuché tu respuesta.",
+  "name": "0-16.wav",
+  "sha256": "51e05d78225f4fd6be459b09a2a54b8cfcc6ae0a29ce9740b478516ca187a91d"
+ },
+ {
+  "voice": 0,
+  "phrase": "No pude reconocer la frase.",
+  "name": "0-17.wav",
+  "sha256": "19b14ffe6282f9fd5101a2878844da4a57ca167b149af4cb6d7ec5264424a3d4"
+ },
+ {
+  "voice": 0,
+  "phrase": "Hecho.",
+  "name": "0-18.wav",
+  "sha256": "dc518b5590f6d5049888245aa506864d011580c18387c91b4cc574a84d1b0ea2"
+ },
+ {
+  "voice": 0,
+  "phrase": "¿En qué te ayudo?",
+  "name": "0-19.wav",
+  "sha256": "98c8cd141430255c726c525757bbdf63048018d9b1bedab36ec56c1f3c96a9af"
+ },
+ {
+  "voice": 0,
+  "phrase": "Hola, Déison. ¿En qué trabajaremos hoy?",
+  "name": "0-20.wav",
+  "sha256": "8be3160e7d352171dbc2a91a0c25dac89bb61836ef73b0987e3eea0b43e335ed"
+ },
+ {
+  "voice": 0,
+  "phrase": "La calculadora está abierta.",
+  "name": "0-21.wav",
+  "sha256": "07f2fad0a9c97c764e857a8d57f60d2040c5c7a1e9ef215f6dce1f942b537e5c"
+ },
+ {
+  "voice": 0,
+  "phrase": "Abriendo la calculadora.",
+  "name": "0-22.wav",
+  "sha256": "a738f530494182eed532effb03cd6f927f7236b6033a77953a10e65f0061edc9"
+ },
+ {
+  "voice": 0,
+  "phrase": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "name": "0-23.wav",
+  "sha256": "d4e71e008b95e43ac2410359abec3b21e1bb3b0f819c315791759904f85bf509"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenos días, Déison.",
+  "name": "1-0.wav",
+  "sha256": "3987fd5b07e3ad8c1ad6213362e28859c9cf119498eb1b2c74e8a3abe414beb1"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenos días, Déi.",
+  "name": "1-1.wav",
+  "sha256": "428da4263ce872e555b87944157959bb5215305b43b607cc29c28c33e11baaac"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenos días, señor.",
+  "name": "1-2.wav",
+  "sha256": "b33519a6e968720a15432e09bdd736e54391e8011cbccdd9d833f9e6350a5098"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenos días, te escucho.",
+  "name": "1-3.wav",
+  "sha256": "003615f6185afa6dc9d1293c312aa82b89e075205ac41a5c7993ee9b39f4a3f8"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas tardes, Déison.",
+  "name": "1-4.wav",
+  "sha256": "4cf1a92cd4f849dd58b91ff683edc949c6a46d5b3cbca8791f6210ab26fed182"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas tardes, Déi.",
+  "name": "1-5.wav",
+  "sha256": "219a1dade5239b65b5de9e18f1568cae6385b5882cef69d119141f375e57df35"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas tardes, señor.",
+  "name": "1-6.wav",
+  "sha256": "7049a2790f096e25a3ad9ce93a6664d7c51c1a8874b99062791fb2038c795e3c"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas tardes, te escucho.",
+  "name": "1-7.wav",
+  "sha256": "00bbac047511f8afa0755c070e599563803b0022668a538eaba7f1c8b4bdcf4a"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas noches, Déison.",
+  "name": "1-8.wav",
+  "sha256": "f3bbd00e816c189dd8b31a8656f0256dc2ac8917b09393f62543061ef06666b3"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas noches, Déi.",
+  "name": "1-9.wav",
+  "sha256": "210ca318dc2eec3645561c40c1ca4e0d5be5d82fa2c7d8e2de86f68ce1e5d3fd"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas noches, señor.",
+  "name": "1-10.wav",
+  "sha256": "09636791d0afb945e750fbea286abe823239c8b422d27c439db7fb131ba7bce7"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas noches, te escucho.",
+  "name": "1-11.wav",
+  "sha256": "77be8c73e498f094b71d6ceae96d446d262a09f27bcd40710ef0a89bd1b22fc0"
+ },
+ {
+  "voice": 1,
+  "phrase": "Listo.",
+  "name": "1-12.wav",
+  "sha256": "c3cba5a7eb385ec3effadb59b19ef2964b2382a49cfaf3c15f85fc97f785d5b9"
+ },
+ {
+  "voice": 1,
+  "phrase": "Te escucho.",
+  "name": "1-13.wav",
+  "sha256": "6f597a3772748ab23e292daab647da518a864f8f59419204137ce5ebcdb8848b"
+ },
+ {
+  "voice": 1,
+  "phrase": "De acuerdo.",
+  "name": "1-14.wav",
+  "sha256": "148811cd16858133af91dd6f7884fc9370a6c4733ec2517a38ed3220617bdde7"
+ },
+ {
+  "voice": 1,
+  "phrase": "Todo preparado.",
+  "name": "1-15.wav",
+  "sha256": "b6f3a6ebe130c0adaf82bd4b377290c7d47cc3afbef643a8015f122291107111"
+ },
+ {
+  "voice": 1,
+  "phrase": "No escuché tu respuesta.",
+  "name": "1-16.wav",
+  "sha256": "afab65da2a99b94b2a0aff2cb59cb2366adbe94d5aa87d6adf582957e1c8e665"
+ },
+ {
+  "voice": 1,
+  "phrase": "No pude reconocer la frase.",
+  "name": "1-17.wav",
+  "sha256": "43fce8c3e31222cd2e01f6d7bc56be1349ab25c4c37dd5cf77e4cba85a729827"
+ },
+ {
+  "voice": 1,
+  "phrase": "Hecho.",
+  "name": "1-18.wav",
+  "sha256": "dfd301cb03ae3dd35ce791645a5a9fde84955756de9599bbfd71a63c771ba268"
+ },
+ {
+  "voice": 1,
+  "phrase": "¿En qué te ayudo?",
+  "name": "1-19.wav",
+  "sha256": "3e700c672acd143bed2e4a7607ec4aa7efd54c9d09b0035038b7cd4ebffaf34b"
+ },
+ {
+  "voice": 1,
+  "phrase": "Hola, Déison. ¿En qué trabajaremos hoy?",
+  "name": "1-20.wav",
+  "sha256": "0b92eab46b852a8efaa80a495ccf688e422835223209dd4e02d797120d70763f"
+ },
+ {
+  "voice": 1,
+  "phrase": "La calculadora está abierta.",
+  "name": "1-21.wav",
+  "sha256": "eab38c55aa7487371b49a8c59b9443e621322f55f7c66b7940f40d009820abd0"
+ },
+ {
+  "voice": 1,
+  "phrase": "Abriendo la calculadora.",
+  "name": "1-22.wav",
+  "sha256": "8d38aff5c2a7f9321363f4a5d94f04c79ce0e2912458de92bd36632833ca4d42"
+ },
+ {
+  "voice": 1,
+  "phrase": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "name": "1-23.wav",
+  "sha256": "af7072c193bffc64433b03e154a2c89c08968a4fa752dd8dd9df41ad357ec0df"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenos días, Déison.",
+  "name": "2-0.wav",
+  "sha256": "8c9691b1adad5c1793002fdb2f606080c41629a3c844f8185ca329fd471d1367"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenos días, Déi.",
+  "name": "2-1.wav",
+  "sha256": "8df2a481883dd9a866a5e7875b89d455eeb3106323d48dd6438754bf2d7ddce7"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenos días, señor.",
+  "name": "2-2.wav",
+  "sha256": "72f82a8c1e2bcdc1231370ec76aa4f91c3199243ffadfa10de5e25053b103983"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenos días, te escucho.",
+  "name": "2-3.wav",
+  "sha256": "f21635a12eef3e2df82143d8375242cac04300b0b7897e2c43f4d264ef8958f5"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas tardes, Déison.",
+  "name": "2-4.wav",
+  "sha256": "3d48b167f4e2df709aa822797d3a73f49380efdb25d4b284d017328592d3811d"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas tardes, Déi.",
+  "name": "2-5.wav",
+  "sha256": "4d31fba0d2a2e1fddb4fc9d5a0122e07524fed6530adcc8e5a65564eac25c106"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas tardes, señor.",
+  "name": "2-6.wav",
+  "sha256": "1c57019a4bb38d441c12ccf2abe457cb80445161f2c2ee04b88595fcea2f752c"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas tardes, te escucho.",
+  "name": "2-7.wav",
+  "sha256": "ece683cd1527705f39d62f143e138173ec4881abbc46ddd3b92cc872befdc122"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas noches, Déison.",
+  "name": "2-8.wav",
+  "sha256": "31c4488d5ebf1cf455e3d4e667be67ce3ba90cff2220f515ebc703621d9ed65b"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas noches, Déi.",
+  "name": "2-9.wav",
+  "sha256": "cec81a5ab28a6392712ea81da4f3e9bcd21f1cb9ff989d6b6065a1a2e102cbc3"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas noches, señor.",
+  "name": "2-10.wav",
+  "sha256": "7120e43afc8a92de03be48f79381e530a891ba4a6a1adb2869aa61019d251e4c"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas noches, te escucho.",
+  "name": "2-11.wav",
+  "sha256": "aed00d76b808ee40a688007bf9288a8e5cdf4c0e15ec42cb474351ffde844741"
+ },
+ {
+  "voice": 2,
+  "phrase": "Listo.",
+  "name": "2-12.wav",
+  "sha256": "a1e4e8fa5b0758d90b14032fde124d743afd741713a7c09feab1b25d5879fd04"
+ },
+ {
+  "voice": 2,
+  "phrase": "Te escucho.",
+  "name": "2-13.wav",
+  "sha256": "6b69874d03fd2733185f0affe43d3054773d3a6e9b78aeefd8a251cced1264b1"
+ },
+ {
+  "voice": 2,
+  "phrase": "De acuerdo.",
+  "name": "2-14.wav",
+  "sha256": "9fa8243ea33de8e3a46be374ae2ec0c58f7ef077c74f496e08e22d8b473e1a6a"
+ },
+ {
+  "voice": 2,
+  "phrase": "Todo preparado.",
+  "name": "2-15.wav",
+  "sha256": "9a6ffbb3b963855018d8f5cf76088b555c83db98a1e4f7416b534f088cea4785"
+ },
+ {
+  "voice": 2,
+  "phrase": "No escuché tu respuesta.",
+  "name": "2-16.wav",
+  "sha256": "aa4c821fdd990c00eda5f37a4d141ad2196dd06587e906d1d133d3ca623d50c1"
+ },
+ {
+  "voice": 2,
+  "phrase": "No pude reconocer la frase.",
+  "name": "2-17.wav",
+  "sha256": "c879989637e19a2fa48088c68fa38ab0d5ef7d6ccea2b1e72db6f90566d56548"
+ },
+ {
+  "voice": 2,
+  "phrase": "Hecho.",
+  "name": "2-18.wav",
+  "sha256": "1708d5e6b47cf5b380a73c577738261bb53201fceaeabe6cb7cd66ec978fd18a"
+ },
+ {
+  "voice": 2,
+  "phrase": "¿En qué te ayudo?",
+  "name": "2-19.wav",
+  "sha256": "f11eda25e9ea1a60cc822c711acac792988dfdb8e99c293d51470e54236cae28"
+ },
+ {
+  "voice": 2,
+  "phrase": "Hola, Déison. ¿En qué trabajaremos hoy?",
+  "name": "2-20.wav",
+  "sha256": "f6d6a516c6d394eeb8f9c9a18770588a0145b8c9d156e3b26341110f29855b12"
+ },
+ {
+  "voice": 2,
+  "phrase": "La calculadora está abierta.",
+  "name": "2-21.wav",
+  "sha256": "adc211fdf8cec211a3a5320c86d75cc8bfe8a9b92f06b30688ce88f8129aafb5"
+ },
+ {
+  "voice": 2,
+  "phrase": "Abriendo la calculadora.",
+  "name": "2-22.wav",
+  "sha256": "28ef28fc88078fa51ef8325595d316ab09dfd2b4862ec3e639034ae7a1c95245"
+ },
+ {
+  "voice": 2,
+  "phrase": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "name": "2-23.wav",
+  "sha256": "2ef691d30cb19eb605c4150b41a36925458c5872546a09b29a39163365544600"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenos días, Déison.",
+  "name": "3-0.wav",
+  "sha256": "ba8a39db74ee6bade910611342998930d8cf2b3fe973491460edcaca2078c227"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenos días, Déi.",
+  "name": "3-1.wav",
+  "sha256": "fd4251b83fde95cc2f224092d0339eba9c77ae060535b74ccafe43f01cb6048e"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenos días, señor.",
+  "name": "3-2.wav",
+  "sha256": "df474a4139997cf86169e9b4c605efc56337881a18e9b2e4a63f828f98a9c34a"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenos días, te escucho.",
+  "name": "3-3.wav",
+  "sha256": "deaf56fe731882779e7d1e3819813859fda4b9ccc9d7429baa50a8541b421ff8"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas tardes, Déison.",
+  "name": "3-4.wav",
+  "sha256": "e9e99a19e5a0424fdcc2df3ab7ea97d1a2bb20500e8490ca955ccb6e7de413a8"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas tardes, Déi.",
+  "name": "3-5.wav",
+  "sha256": "c18a615479d8f906efd54e7d4f9ba2026179be4df4a5e0274386f2c1c2a2a59f"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas tardes, señor.",
+  "name": "3-6.wav",
+  "sha256": "2773ab8643d18b1bc0a6b101cc4ee7f01051fad2778e72f7f3916cb19030bf33"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas tardes, te escucho.",
+  "name": "3-7.wav",
+  "sha256": "652c3e0c66e0c1f8f41d7785326198c320a5687869fb5a48adeab46a936fd826"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas noches, Déison.",
+  "name": "3-8.wav",
+  "sha256": "f3bbd00e816c189dd8b31a8656f0256dc2ac8917b09393f62543061ef06666b3"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas noches, Déi.",
+  "name": "3-9.wav",
+  "sha256": "f712f2a39205d42137f3372b9797a9266544f87dd600e506c6f1efcd6888859d"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas noches, señor.",
+  "name": "3-10.wav",
+  "sha256": "eb4a70c2b3fe88a48a48af38119f020a8835a28c5b8ae02f0b6e2c2662a513c6"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas noches, te escucho.",
+  "name": "3-11.wav",
+  "sha256": "356c64333a7d5e1aa11c5627b9a0c140616ee55399864a7a435672df746c3cb8"
+ },
+ {
+  "voice": 3,
+  "phrase": "Listo.",
+  "name": "3-12.wav",
+  "sha256": "1b354e215333ce4f4182deb36a1a97f186cc079ea0202868adea1e743132a673"
+ },
+ {
+  "voice": 3,
+  "phrase": "Te escucho.",
+  "name": "3-13.wav",
+  "sha256": "b8cf44c648b35765b12e47a5668c510616f5fb8e8fee0e39d8c5ef6ea8edb601"
+ },
+ {
+  "voice": 3,
+  "phrase": "De acuerdo.",
+  "name": "3-14.wav",
+  "sha256": "148811cd16858133af91dd6f7884fc9370a6c4733ec2517a38ed3220617bdde7"
+ },
+ {
+  "voice": 3,
+  "phrase": "Todo preparado.",
+  "name": "3-15.wav",
+  "sha256": "655872664f20a8b6ed83a89311140e6ad7e45577f34a3ccb86f9b5797c5cabbd"
+ },
+ {
+  "voice": 3,
+  "phrase": "No escuché tu respuesta.",
+  "name": "3-16.wav",
+  "sha256": "a0f8b255bc20eecbef8c094301a971b0c0b5ad060567a28488bbd2066d96c619"
+ },
+ {
+  "voice": 3,
+  "phrase": "No pude reconocer la frase.",
+  "name": "3-17.wav",
+  "sha256": "382c34a16b2bbd6d8aaceb03251b4112ad578f4e99f2d3d8d1d0ba4d7984319f"
+ },
+ {
+  "voice": 3,
+  "phrase": "Hecho.",
+  "name": "3-18.wav",
+  "sha256": "9acac4467415e1a3cec39a381ec513ab08772598638e289790673ea6d1186388"
+ },
+ {
+  "voice": 3,
+  "phrase": "¿En qué te ayudo?",
+  "name": "3-19.wav",
+  "sha256": "3e700c672acd143bed2e4a7607ec4aa7efd54c9d09b0035038b7cd4ebffaf34b"
+ },
+ {
+  "voice": 3,
+  "phrase": "Hola, Déison. ¿En qué trabajaremos hoy?",
+  "name": "3-20.wav",
+  "sha256": "3247b9b47742b1ec6650df7d9c5d8e128d8c7ae614a31080f466f14ecc74023e"
+ },
+ {
+  "voice": 3,
+  "phrase": "La calculadora está abierta.",
+  "name": "3-21.wav",
+  "sha256": "de6ef8b9300d516344cb3eba8edfed37f29a664de0e8c73ac0048b1b1fa09799"
+ },
+ {
+  "voice": 3,
+  "phrase": "Abriendo la calculadora.",
+  "name": "3-22.wav",
+  "sha256": "3c5ead231f8a038b7dfc232dafeb4c736e8736fdafa9e6b7e500a712d4c788db"
+ },
+ {
+  "voice": 3,
+  "phrase": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "name": "3-23.wav",
+  "sha256": "210b74556d05a8df0e97cc12f14ae367165bc7495e44f857228eb9a87054913c"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenos días, Déison.",
+  "name": "4-0.wav",
+  "sha256": "40bc2fe0adeec7721fb49e35ccf8bf774b4773d1c99e4984cd9f12c73a9bd399"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenos días, Déi.",
+  "name": "4-1.wav",
+  "sha256": "ae71c183829a89c61ebe306522abd56fb8d12dc4356620b5ffd15c525badbeec"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenos días, señor.",
+  "name": "4-2.wav",
+  "sha256": "14454a002c2d0509ec15840105b6417177975aa34aed4ac28e147a52a8dfd0d6"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenos días, te escucho.",
+  "name": "4-3.wav",
+  "sha256": "36bed3188314cf3db728610078776b07dbfd3c99f6bd4e6a50af63c88fe24ca6"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas tardes, Déison.",
+  "name": "4-4.wav",
+  "sha256": "1907e34623e992c180936cb2c4b057bdbfd685ed7cda48436a9555c62644e0b9"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas tardes, Déi.",
+  "name": "4-5.wav",
+  "sha256": "0877e1daa7e4c260d323b1e62105b729b25f774b15c657284c96d318174560d7"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas tardes, señor.",
+  "name": "4-6.wav",
+  "sha256": "6a0ee81eaa6ca763ffe3eddbb7614371b64670748154b6551d03aede3e3af5f8"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas tardes, te escucho.",
+  "name": "4-7.wav",
+  "sha256": "1810fb15b4503e9a01c6bff20c64915fe4ae92788af42b6b4a7bc862bceaee49"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas noches, Déison.",
+  "name": "4-8.wav",
+  "sha256": "f296bc3f59101e5d301833bcc7adcecf29a50fb66e73e6dfae4b28dd54dd137f"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas noches, Déi.",
+  "name": "4-9.wav",
+  "sha256": "7f00a56dd0c45e9b7de5c78ac325d8afc4f1651c421fa5b9d9b7ae97c96f2fab"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas noches, señor.",
+  "name": "4-10.wav",
+  "sha256": "6cc755d321a948bc6f35031afa41fd28f3d43f7e9607c6060c7fcefd402dbf14"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas noches, te escucho.",
+  "name": "4-11.wav",
+  "sha256": "f285dfe78ba526a3edef78b6f3345fd6596dee988a1c50d06ab193ed135bb05c"
+ },
+ {
+  "voice": 4,
+  "phrase": "Listo.",
+  "name": "4-12.wav",
+  "sha256": "baaff3f2144f0c9985544fcc58a226f5251e7eaf803839ed1e633439bc9eee33"
+ },
+ {
+  "voice": 4,
+  "phrase": "Te escucho.",
+  "name": "4-13.wav",
+  "sha256": "4a5f00b1b2c654e0de0ed90176efa833955b587e8ab43a93ae56fd83362d4e2f"
+ },
+ {
+  "voice": 4,
+  "phrase": "De acuerdo.",
+  "name": "4-14.wav",
+  "sha256": "b830aa43fb81ebcae91a21d76ebd5d9e50222d74109828a954112d72c4928656"
+ },
+ {
+  "voice": 4,
+  "phrase": "Todo preparado.",
+  "name": "4-15.wav",
+  "sha256": "aee598308bc4bbed00dde41ef04e375f84b3709af787ea4508c3be971d605b04"
+ },
+ {
+  "voice": 4,
+  "phrase": "No escuché tu respuesta.",
+  "name": "4-16.wav",
+  "sha256": "af2ca2b16aab58118d72358c8b3fd81e6e3910b614a37fe5fc1e42ee90c6e0f2"
+ },
+ {
+  "voice": 4,
+  "phrase": "No pude reconocer la frase.",
+  "name": "4-17.wav",
+  "sha256": "1b3fe87bc3d19d5d6a596424a1df4dda652bc10940ce6bb76eaece7a47cf11c4"
+ },
+ {
+  "voice": 4,
+  "phrase": "Hecho.",
+  "name": "4-18.wav",
+  "sha256": "8eba379323cbff275618294c8c52e33a92b9d38fe91e0eefc8a6a27d443f51f0"
+ },
+ {
+  "voice": 4,
+  "phrase": "¿En qué te ayudo?",
+  "name": "4-19.wav",
+  "sha256": "17ac9e6d36ca790feda1271c6ecee171751fcc883bbc001e5be3767d07bf2efb"
+ },
+ {
+  "voice": 4,
+  "phrase": "Hola, Déison. ¿En qué trabajaremos hoy?",
+  "name": "4-20.wav",
+  "sha256": "3d90e3096c8a7fd24a54dd0125c02f8cf2c283923d744ff3d25da7cf3e81ec47"
+ },
+ {
+  "voice": 4,
+  "phrase": "La calculadora está abierta.",
+  "name": "4-21.wav",
+  "sha256": "917beef27202d0ec92651e7561a7ccc1665df50f818e5170f498ccdb03c63854"
+ },
+ {
+  "voice": 4,
+  "phrase": "Abriendo la calculadora.",
+  "name": "4-22.wav",
+  "sha256": "2188ed18779ea0d8a97d67b5c97ba5d818951834adb413bc6cdb917eafcdf70d"
+ },
+ {
+  "voice": 4,
+  "phrase": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "name": "4-23.wav",
+  "sha256": "c0d8e21fe1c21ba9cc48014f5dda4094a835cc38c7594a93f9c2f9847ded7c49"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenos días, Déison.",
+  "name": "6-0.wav",
+  "sha256": "35ecd1bdc34f7adfcf26e57c8f56ddeca482a2eed1938ed53c19aed6c98916d2"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenos días, Déi.",
+  "name": "6-1.wav",
+  "sha256": "5c912e9127ac8bb4174f7963b38042648b03dd9dfbb86bb7e57d3d17cedfe6c8"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenos días, señor.",
+  "name": "6-2.wav",
+  "sha256": "6a60beb81a09710ed5f7cc9ef698ac6fb98dbbf3276474629a377df03d0d305a"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenos días, te escucho.",
+  "name": "6-3.wav",
+  "sha256": "84ee4b7fbf1a796725ae3809b0a7fbc5a804a4c014153cfa12d040dcc067304b"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas tardes, Déison.",
+  "name": "6-4.wav",
+  "sha256": "bb5b1ef6828751c60842652b3295a03062680c3c14858439e71d0b085d75ac53"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas tardes, Déi.",
+  "name": "6-5.wav",
+  "sha256": "eb54f3dba76e540c910a488eab1deb872070a358095681de8584c94869419085"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas tardes, señor.",
+  "name": "6-6.wav",
+  "sha256": "1e43de5063e9a2d2ab98c4a73c9dc08df30dd9d520e7c30360f17d27bd4c1cb4"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas tardes, te escucho.",
+  "name": "6-7.wav",
+  "sha256": "afc9c3899341d620f9dcf7e225dbc9c9aec460807176a1c5af3f0a7b5ed5c785"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas noches, Déison.",
+  "name": "6-8.wav",
+  "sha256": "dc07551b5e634f409306c453878709ce6b8daeb936304dc12e3e3224bad41112"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas noches, Déi.",
+  "name": "6-9.wav",
+  "sha256": "ba80b6664160b9bccd31b5126782cc9317e2df2d44bb959a3bcca0ff0a42d5e5"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas noches, señor.",
+  "name": "6-10.wav",
+  "sha256": "71b95539e0682d631c362da61349d590c0f198190895e124f2cfb24dfcbf7710"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas noches, te escucho.",
+  "name": "6-11.wav",
+  "sha256": "dc4cd5f80396117a8b9cefd063d6f13f38f6149b6aa7da4da6ac792dc1ad5f2c"
+ },
+ {
+  "voice": 6,
+  "phrase": "Listo.",
+  "name": "6-12.wav",
+  "sha256": "ac5a8d224482e06ef4a849d5d035ced7f66418f6aab81042813a54669c8dcc02"
+ },
+ {
+  "voice": 6,
+  "phrase": "Te escucho.",
+  "name": "6-13.wav",
+  "sha256": "191148ba11e9afa495170f2415a2906e4d82350d61759d6c953184e06e37bec5"
+ },
+ {
+  "voice": 6,
+  "phrase": "De acuerdo.",
+  "name": "6-14.wav",
+  "sha256": "7f215ee19af67281cac77393b5dce19b0397c25ff9fae4c1193b1a3b7c6b9c12"
+ },
+ {
+  "voice": 6,
+  "phrase": "Todo preparado.",
+  "name": "6-15.wav",
+  "sha256": "0ff4d0ccdf0943918e7d6116df0549df1c99bc4e022ef97c3669bc4702e5dd18"
+ },
+ {
+  "voice": 6,
+  "phrase": "No escuché tu respuesta.",
+  "name": "6-16.wav",
+  "sha256": "4814618069e97a22ad5838da0c17a140b1e5b07b6b7cd405ef01762648444e10"
+ },
+ {
+  "voice": 6,
+  "phrase": "No pude reconocer la frase.",
+  "name": "6-17.wav",
+  "sha256": "92e0e7cee1834a3e0a361364206069dff0fa8d74085ba7c9436fc1e85ca45169"
+ },
+ {
+  "voice": 6,
+  "phrase": "Hecho.",
+  "name": "6-18.wav",
+  "sha256": "1587f29f94df7c0c31ce29e1890790c6ebc283109ebd5f4b6aa2db309996a369"
+ },
+ {
+  "voice": 6,
+  "phrase": "¿En qué te ayudo?",
+  "name": "6-19.wav",
+  "sha256": "c927a52acaf6e926670aa1321696a80cc6fe146f76387f99b6c13000435af296"
+ },
+ {
+  "voice": 6,
+  "phrase": "Hola, Déison. ¿En qué trabajaremos hoy?",
+  "name": "6-20.wav",
+  "sha256": "ea50db9564ac18ef2f53345cf30849f209d8c51c7ca066c14cea399665249422"
+ },
+ {
+  "voice": 6,
+  "phrase": "La calculadora está abierta.",
+  "name": "6-21.wav",
+  "sha256": "04afc7d8542f6c1a4edb268fc68f66cf0adf86243665329e2264eb4191ed1ba3"
+ },
+ {
+  "voice": 6,
+  "phrase": "Abriendo la calculadora.",
+  "name": "6-22.wav",
+  "sha256": "79c90721b164a8f684cefc2c2807d0559367598b111b4fc75fc2534c18ee1aaa"
+ },
+ {
+  "voice": 6,
+  "phrase": "Buenas noches, Déison. ¿En qué trabajaremos hoy?",
+  "name": "6-23.wav",
+  "sha256": "66b93edd2d06d740ce6a735d84fce3c6e0b83ea5f5c1410ccd4d3085ddd7ecda"
+ }
+]

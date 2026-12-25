@@ -1,0 +1,3 @@
+﻿JARVIS_Setup_x64.exe NotSigned
+JARVIS.exe NotSigned
+Jarvis.Engine.exe NotSigned

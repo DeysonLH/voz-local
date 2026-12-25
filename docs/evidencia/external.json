@@ -1,0 +1,1548 @@
+{
+ "Results": [
+  {
+   "group": "habla · falsos",
+   "hits": 0,
+   "total": 32,
+   "seconds": 369.53999999999996
+  },
+  {
+   "group": "pareja_Clap_rr · aciertos",
+   "hits": 150,
+   "total": 150,
+   "seconds": 351.52343749999983
+  },
+  {
+   "group": "pareja_SoloClap_vl · aciertos",
+   "hits": 60,
+   "total": 60,
+   "seconds": 125.84531249999999
+  },
+  {
+   "group": "simple · falsos",
+   "hits": 0,
+   "total": 10,
+   "seconds": 15.7859375
+  },
+  {
+   "group": "VCSL · parejas",
+   "hits": 210,
+   "total": 210,
+   "seconds": 0
+  }
+ ],
+ "rows": [
+  {
+   "name": "habla-1001146817223348054.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10050510856477907332.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-1008205615316519958.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10084850086754329587.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10107325335956726764.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-1013662909103347734.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10149016836336603986.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10150624747569080019.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10155332265364188477.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 2
+  },
+  {
+   "name": "habla-10192388533260519980.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10206659851013694932.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10234623649795772963.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10236991702517253859.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10259154172012782402.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10286137499198568147.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10292824205703786391.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10312331453126623791.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10315904723874737458.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10326364514449199568.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10333693975325005728.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10354312288366679631.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10366594263663833763.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10390556751893819479.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10392071693484834973.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "habla-10449947816395303585.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10482193319000602077.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10492774437691150637.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10499606678746249193.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10501369679438238184.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10525086999452368592.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-1055543750158319893.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "habla-10562213540190411103.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 0
+  },
+  {
+   "name": "pareja_Clap_rr-0-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-4-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-4-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-4-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-4-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-4-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-5-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-5-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-5-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-5-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-0-5-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-4-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-4-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-4-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-4-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-4-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-5-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-5-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-5-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-5-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-1-5-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-4-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-4-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-4-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-4-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-4-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-5-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-5-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-5-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-5-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-2-5-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-4-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-4-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-4-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-4-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-4-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-5-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-5-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-5-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-5-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-3-5-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-5-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-5-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-5-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-5-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-4-5-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-4-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-4-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-4-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-4-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_Clap_rr-5-4-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-0-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-1-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-3-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-3-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-3-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-3-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-2-3-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-0-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-0-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-0-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-0-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-0-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-1-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-1-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-1-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-1-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-1-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-2-205.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-2-315.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-2-470.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-2-625.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "pareja_SoloClap_vl-3-2-805.pcm",
+   "positive": true,
+   "events": 1,
+   "valid": 2
+  },
+  {
+   "name": "simple-Clap_rr0.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-Clap_rr1.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-Clap_rr2.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-Clap_rr3.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-Clap_rr4.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-Clap_rr5.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-SoloClap_vl0.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-SoloClap_vl1.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-SoloClap_vl2.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  },
+  {
+   "name": "simple-SoloClap_vl3.pcm",
+   "positive": false,
+   "events": 0,
+   "valid": 1
+  }
+ ]
+}

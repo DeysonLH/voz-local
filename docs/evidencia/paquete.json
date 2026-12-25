@@ -1,0 +1,26 @@
+{
+  "JARVIS_Setup_x64.exe": {
+    "format": "PE32+ x64",
+    "subsystem": 2,
+    "certificateTableSize": 0,
+    "size": 1483467815
+  },
+  "JARVIS.exe": {
+    "format": "PE32+ x64",
+    "subsystem": 2,
+    "certificateTableSize": 0,
+    "size": 209920
+  },
+  "Jarvis.Engine.exe": {
+    "format": "PE32+ x64",
+    "subsystem": 3,
+    "certificateTableSize": 0,
+    "size": 162304
+  },
+  "embeddedPortableSHA256": "7dec3c4796455eb38712c4b3d41ba06f120aee160e6d543a3b1abda9d01044cb",
+  "fileCount": 665,
+  "totalBytes": 1660592530,
+  "bundled": 8,
+  "cachedAudio": 144,
+  "passed": true
+}

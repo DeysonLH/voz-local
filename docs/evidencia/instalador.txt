@@ -1,0 +1,25 @@
+﻿0 ms   Prueba aislada de instalación x64
+95 ms   OK Rechazo de un modelo alterado del mismo tamaño por SHA-256
+148 ms   OK Cancelación y reversión tras escribir el primer bloque
+167 ms   OK Protección de ruta no vacía
+188 ms   Instalando componentes 0 %
+5025 ms   Verificando modelos locales 10 %
+7932 ms   Verificando modelos locales 20 %
+10382 ms   Verificando modelos locales 30 %
+12284 ms   Verificando modelos locales 40 %
+13956 ms   Verificando modelos locales 50 %
+16030 ms   Verificando modelos locales 60 %
+17677 ms   Verificando modelos locales 70 %
+19222 ms   Verificando modelos locales 80 %
+22564 ms   Instalando componentes 90 %
+27182 ms   Instalación completa 100 %
+27183 ms   OK Registro de desinstalación del usuario de prueba
+27185 ms   OK Valor de inicio opcional aislado
+27204 ms   OK Dos archivos .lnk resueltos al ejecutable instalado
+27205 ms   OK Desinstalador y catálogo de 665 entradas
+36680 ms   OK Inicio, consulta WPF, verificación de modelos y salida de JARVIS.exe
+44026 ms   OK Ejecución del desinstalador aislado
+44028 ms   OK Limpieza de subclaves y accesos
+44029 ms   OK Se conservan el documento propio y el archivo modificado
+44031 ms   OK Solo permanecen los dos archivos protegidos
+44042 ms   FIN CORRECTO

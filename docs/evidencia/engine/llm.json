@@ -1,0 +1,50 @@
+[
+ {
+  "model": "0.5b",
+  "prompt": "¿Qué es la energía solar?",
+  "answer": "La energía solar es la energía que se genera por el procesamiento de partículas en el espacio.",
+  "latency": 8.16,
+  "peakMiB": 586.96,
+  "firstToken": 5.805
+ },
+ {
+  "model": "0.5b",
+  "prompt": "Traduce al inglés: Necesito terminar mi proyecto hoy.",
+  "answer": " necesito terminar mi proyecto hoy.",
+  "latency": 2.677,
+  "peakMiB": 588.7,
+  "firstToken": 1.551
+ },
+ {
+  "model": "0.5b",
+  "prompt": "Resume en una frase: El martes visité Lima por trabajo. El miércoles viajé a Piura para visitar a mis amigos.",
+  "answer": "El asistente local visitó Lima por trabajo el martes y viajó a Piura el miércoles para visitar a amigos.",
+  "latency": 7.747,
+  "peakMiB": 594.19,
+  "firstToken": 2.059
+ },
+ {
+  "model": "1.5b",
+  "prompt": "¿Qué es la energía solar?",
+  "answer": "La energía solar proviene de la radiación del sol que alcanza la Tierra, utilizada para generar electricidad.",
+  "latency": 20.411,
+  "peakMiB": 1203.35,
+  "firstToken": 12.599
+ },
+ {
+  "model": "1.5b",
+  "prompt": "Traduce al inglés: Necesito terminar mi proyecto hoy.",
+  "answer": "I need to finish my project today.",
+  "latency": 4.415,
+  "peakMiB": 1205.78,
+  "firstToken": 2.621
+ },
+ {
+  "model": "1.5b",
+  "prompt": "Resume en una frase: El martes visité Lima por trabajo. El miércoles viajé a Piura para visitar a mis amigos.",
+  "answer": "En el martes visité Lima para trabajo y en el miércoles viajé a Piura para visitar a mis amigos.",
+  "latency": 10.234,
+  "peakMiB": 1211.94,
+  "firstToken": 3.467
+ }
+]

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Jarvis.Core</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Jarvis.Tests" />
+    <InternalsVisibleTo Include="JARVIS" Condition="'$(JarvisQA)'=='true'" />
+    <EmbeddedResource Include="../../assets/models.json" LogicalName="Models" />
+    <PackageReference Include="NAudio.Wasapi" Version="[2.2.1]" />
+    <PackageReference Include="PdfPig" Version="[0.1.16]" />
+    <ProjectReference Include="../Shared/Shared.csproj" />
+  </ItemGroup>
+</Project>

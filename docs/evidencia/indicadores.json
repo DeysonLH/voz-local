@@ -1,0 +1,365 @@
+{
+  "estabilidad-inicial": {
+    "start": "2026-12-22T01:46:45.3443230Z",
+    "end": "2026-12-22T02:46:45.4759825Z",
+    "duration_s": 3600.132,
+    "cpuSeconds": 21.0469,
+    "computerCPU_pct": 0.14615,
+    "samples": 241,
+    "maxSampleGap_s": 15.342,
+    "captureChecks": 241,
+    "maxWorkers": 0,
+    "unlabelledPairs": 0,
+    "queries_ms": {
+      "n": 12,
+      "min": 108,
+      "median": 125.0,
+      "mean": 139.3333,
+      "p95": 328,
+      "max": 328,
+      "last": 125
+    },
+    "working_MiB": {
+      "n": 241,
+      "min": 105.262,
+      "median": 108.953,
+      "mean": 110.1234,
+      "p95": 124.531,
+      "max": 138.59,
+      "last": 109.145
+    },
+    "private_MiB": {
+      "n": 241,
+      "min": 56.301,
+      "median": 59.691,
+      "mean": 59.5372,
+      "p95": 61.363,
+      "max": 66.059,
+      "last": 61.578
+    },
+    "handles": {
+      "n": 241,
+      "min": 876.0,
+      "median": 877.0,
+      "mean": 879.5353,
+      "p95": 890.0,
+      "max": 914.0,
+      "last": 880.0
+    },
+    "threads": {
+      "n": 241,
+      "min": 19.0,
+      "median": 20.0,
+      "mean": 20.1577,
+      "p95": 23.0,
+      "max": 31.0,
+      "last": 20.0
+    }
+  },
+  "estabilidad-intermedia": {
+    "start": "2026-12-23T16:20:51.0812260Z",
+    "end": "2026-12-23T17:20:51.2287999Z",
+    "duration_s": 3600.147,
+    "cpuSeconds": 29.9062,
+    "computerCPU_pct": 0.20767,
+    "samples": 241,
+    "maxSampleGap_s": 38.632,
+    "captureChecks": 241,
+    "maxWorkers": 0,
+    "unlabelledPairs": 4,
+    "queries_ms": {
+      "n": 12,
+      "min": 125,
+      "median": 141.0,
+      "mean": 303.4167,
+      "p95": 2138,
+      "max": 2138,
+      "last": 142
+    },
+    "working_MiB": {
+      "n": 241,
+      "min": 101.531,
+      "median": 107.645,
+      "mean": 109.2394,
+      "p95": 133.957,
+      "max": 140.18,
+      "last": 108.488
+    },
+    "private_MiB": {
+      "n": 241,
+      "min": 57.547,
+      "median": 61.0,
+      "mean": 61.0232,
+      "p95": 64.027,
+      "max": 65.152,
+      "last": 62.934
+    },
+    "handles": {
+      "n": 241,
+      "min": 876.0,
+      "median": 883.0,
+      "mean": 884.8299,
+      "p95": 895.0,
+      "max": 920.0,
+      "last": 899.0
+    },
+    "threads": {
+      "n": 241,
+      "min": 19.0,
+      "median": 20.0,
+      "mean": 20.9959,
+      "p95": 24.0,
+      "max": 33.0,
+      "last": 22.0
+    }
+  },
+  "estabilidad-parcial": {
+    "start": "2026-12-21T19:34:12.4849203Z",
+    "end": "2026-12-21T20:23:57.4909786Z",
+    "duration_s": 2985.006,
+    "cpuSeconds": 28.3438,
+    "computerCPU_pct": 0.23738,
+    "samples": 200,
+    "maxSampleGap_s": 15.221,
+    "captureChecks": 200,
+    "maxWorkers": 0,
+    "unlabelledPairs": 1,
+    "queries_ms": {
+      "n": 9,
+      "min": 125,
+      "median": 127,
+      "mean": 141.7778,
+      "p95": 221,
+      "max": 221,
+      "last": 126
+    },
+    "working_MiB": {
+      "n": 200,
+      "min": 101.379,
+      "median": 105.69149999999999,
+      "mean": 107.124,
+      "p95": 135.941,
+      "max": 142.547,
+      "last": 101.496
+    },
+    "private_MiB": {
+      "n": 200,
+      "min": 60.629,
+      "median": 63.316,
+      "mean": 63.6355,
+      "p95": 66.012,
+      "max": 76.613,
+      "last": 65.777
+    },
+    "handles": {
+      "n": 200,
+      "min": 870.0,
+      "median": 882.0,
+      "mean": 882.675,
+      "p95": 901.0,
+      "max": 913.0,
+      "last": 882.0
+    },
+    "threads": {
+      "n": 200,
+      "min": 19.0,
+      "median": 21.0,
+      "mean": 21.12,
+      "p95": 24.0,
+      "max": 31.0,
+      "last": 20.0
+    }
+  },
+  "estabilidad-revision": {
+    "start": "2026-12-23T16:46:35.8032487Z",
+    "end": "2026-12-23T17:46:35.9585648Z",
+    "duration_s": 3600.156,
+    "cpuSeconds": 27.125,
+    "computerCPU_pct": 0.18836,
+    "samples": 241,
+    "maxSampleGap_s": 15.229,
+    "captureChecks": 241,
+    "maxWorkers": 0,
+    "unlabelledPairs": 2,
+    "queries_ms": {
+      "n": 12,
+      "min": 122,
+      "median": 141.0,
+      "mean": 144.3333,
+      "p95": 226,
+      "max": 226,
+      "last": 142
+    },
+    "working_MiB": {
+      "n": 241,
+      "min": 104.477,
+      "median": 108.785,
+      "mean": 110.9168,
+      "p95": 133.582,
+      "max": 151.211,
+      "last": 109.254
+    },
+    "private_MiB": {
+      "n": 241,
+      "min": 60.609,
+      "median": 63.816,
+      "mean": 63.8189,
+      "p95": 64.438,
+      "max": 78.465,
+      "last": 65.0
+    },
+    "handles": {
+      "n": 241,
+      "min": 879.0,
+      "median": 893.0,
+      "mean": 893.6266,
+      "p95": 904.0,
+      "max": 913.0,
+      "last": 913.0
+    },
+    "threads": {
+      "n": 241,
+      "min": 19.0,
+      "median": 20.0,
+      "mean": 20.6432,
+      "p95": 23.0,
+      "max": 30.0,
+      "last": 21.0
+    }
+  },
+  "negatives": {
+    "trials": 192,
+    "triggered": 0,
+    "seconds": 986.82
+  },
+  "pairs": [
+    {
+      "test": "clap-same-development",
+      "hits": 698,
+      "total": 704,
+      "percent": 99.148
+    },
+    {
+      "test": "clap-same-holdout",
+      "hits": 485,
+      "total": 493,
+      "percent": 98.377
+    },
+    {
+      "test": "clap-challenge",
+      "hits": 1181,
+      "total": 1197,
+      "percent": 98.663
+    },
+    {
+      "test": "external",
+      "hits": 210,
+      "total": 210,
+      "percent": 100.0
+    },
+    {
+      "test": "room",
+      "hits": 422,
+      "total": 440,
+      "percent": 95.909
+    },
+    {
+      "test": "room-hold",
+      "hits": 419,
+      "total": 440,
+      "percent": 95.227
+    }
+  ],
+  "fleurs": [
+    {
+      "size": "tiny",
+      "noise": "clean",
+      "recordings": 32,
+      "seconds": 369.54,
+      "words": 793,
+      "errors": 168,
+      "WER_pct": 21.185,
+      "median_s": 0.7935000000000001,
+      "maxWorkingMiB": 258.88
+    },
+    {
+      "size": "tiny",
+      "noise": "17 dB",
+      "recordings": 32,
+      "seconds": 369.54,
+      "words": 793,
+      "errors": 376,
+      "WER_pct": 47.415,
+      "median_s": 0.9944999999999999,
+      "maxWorkingMiB": 258.88
+    },
+    {
+      "size": "base",
+      "noise": "clean",
+      "recordings": 32,
+      "seconds": 369.54,
+      "words": 793,
+      "errors": 75,
+      "WER_pct": 9.458,
+      "median_s": 1.3075,
+      "maxWorkingMiB": 291.92
+    },
+    {
+      "size": "base",
+      "noise": "17 dB",
+      "recordings": 32,
+      "seconds": 369.54,
+      "words": 793,
+      "errors": 108,
+      "WER_pct": 13.619,
+      "median_s": 1.2985,
+      "maxWorkingMiB": 300.2
+    },
+    {
+      "size": "small",
+      "noise": "clean",
+      "recordings": 32,
+      "seconds": 369.54,
+      "words": 793,
+      "errors": 57,
+      "WER_pct": 7.188,
+      "median_s": 4.3245000000000005,
+      "maxWorkingMiB": 493.56
+    },
+    {
+      "size": "small",
+      "noise": "17 dB",
+      "recordings": 32,
+      "seconds": 369.54,
+      "words": 793,
+      "errors": 62,
+      "WER_pct": 7.818,
+      "median_s": 4.8715,
+      "maxWorkingMiB": 520.2
+    }
+  ],
+  "voice": [
+    {
+      "profile": "Profesional",
+      "clips": 14,
+      "median_s": 2.3265000000000002,
+      "medianRTF": 0.9439,
+      "maxWorkingMiB": 241.05
+    },
+    {
+      "profile": "Dave",
+      "clips": 14,
+      "median_s": 0.223,
+      "medianRTF": 0.1044,
+      "maxWorkingMiB": 191.94
+    }
+  ],
+  "integration": {
+    "passed": 32,
+    "checks": 32
+  },
+  "flujo": {
+    "passed": 35,
+    "checks": 35
+  }
+}

@@ -1,0 +1,226 @@
+[
+ {
+  "topic": "Captura de prueba en espera",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 0
+ },
+ {
+  "topic": "Saludo precalculado",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 118
+ },
+ {
+  "topic": "Integridad qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6103
+ },
+ {
+  "topic": "Integridad ggml-base-q5_1.bin",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6104
+ },
+ {
+  "topic": "Integridad model_quantized.onnx",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6104
+ },
+ {
+  "topic": "Integridad em_alex.bin",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6105
+ },
+ {
+  "topic": "Integridad em_santa.bin",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6105
+ },
+ {
+  "topic": "Integridad tokenizer.json",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6105
+ },
+ {
+  "topic": "Integridad es_ES-davefx-medium.onnx",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6105
+ },
+ {
+  "topic": "Integridad es_ES-davefx-medium.onnx.json",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 6105
+ },
+ {
+  "topic": "Verificación de modelos",
+  "ok": true,
+  "info": "SHA-256",
+  "ms": 5987,
+  "elapsed": 6105
+ },
+ {
+  "topic": "Síntesis Dave",
+  "ok": true,
+  "info": "1.567 s de PCM a 22050 Hz",
+  "ms": 22040,
+  "elapsed": 28147
+ },
+ {
+  "topic": "Calibración completa por audio",
+  "ok": true,
+  "info": "7 impulsos aceptados",
+  "ms": null,
+  "elapsed": 28410
+ },
+ {
+  "topic": "Doble palmada a evento de activación",
+  "ok": true,
+  "info": "Entrada temporizada de 20 ms",
+  "ms": 366,
+  "elapsed": 29849
+ },
+ {
+  "topic": "Bloqueo durante el saludo",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 31471
+ },
+ {
+  "topic": "Sin reactivación durante la reproducción",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 33390
+ },
+ {
+  "topic": "VAD y reconocimiento de orden de hora",
+  "ok": true,
+  "info": "Díme la hora, por favor.",
+  "ms": 890,
+  "elapsed": 34281
+ },
+ {
+  "topic": "Respuesta de hora",
+  "ok": true,
+  "info": "Son las 17:02.",
+  "ms": null,
+  "elapsed": 41000
+ },
+ {
+  "topic": "Secuencia de estados",
+  "ok": true,
+  "info": "SinMicrofono → Espera → Activando → Hablando → Escuchando → Procesando → Procesando → Ejecutando → Procesando → Hablando → Espera",
+  "ms": null,
+  "elapsed": 41020
+ },
+ {
+  "topic": "PCM real y retorno a cero",
+  "ok": true,
+  "info": "275 lecturas del reloj de audio",
+  "ms": null,
+  "elapsed": 41026
+ },
+ {
+  "topic": "Privacidad",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 41105
+ },
+ {
+  "topic": "Consulta directa sin motores",
+  "ok": true,
+  "info": "Quedan 1.6 GiB de 7.4 GiB de memoria.",
+  "ms": 51,
+  "elapsed": 41188
+ },
+ {
+  "topic": "Permiso denegado",
+  "ok": true,
+  "info": "Para continuar habilita «abrir aplicaciones» en Ajustes · Permisos.",
+  "ms": null,
+  "elapsed": 41206
+ },
+ {
+  "topic": "Modelo Qwen en fragmentos",
+  "ok": true,
+  "info": "The book is on the table.",
+  "ms": 8575,
+  "elapsed": 49781
+ },
+ {
+  "topic": "Cancelar una inferencia",
+  "ok": true,
+  "info": "Acción detenida.",
+  "ms": 278,
+  "elapsed": 50302
+ },
+ {
+  "topic": "Síntesis Profesional",
+  "ok": true,
+  "info": "0.950 s de PCM a 24000 Hz",
+  "ms": 5298,
+  "elapsed": 55600
+ },
+ {
+  "topic": "Descarga por inactividad",
+  "ok": true,
+  "info": "Espera configurada de cinco segundos",
+  "ms": 7841,
+  "elapsed": 63442
+ },
+ {
+  "topic": "Un archivo opcional suelto no sustituye el grupo",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 63454
+ },
+ {
+  "topic": "Reparación desde copias locales",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 64394
+ },
+ {
+  "topic": "Sin procesos huérfanos",
+  "ok": true,
+  "info": "5 procesos distintos.",
+  "ms": null,
+  "elapsed": 64865
+ },
+ {
+  "topic": "Memoria del ensayo",
+  "ok": true,
+  "info": "1306 MiB de conjunto residente agregado. Muestreo cada 50 ms.",
+  "ms": null,
+  "elapsed": 64865
+ },
+ {
+  "topic": "Persistencia del cierre del micrófono",
+  "ok": true,
+  "info": "",
+  "ms": null,
+  "elapsed": 64868
+ }
+]
